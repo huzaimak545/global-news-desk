@@ -1,0 +1,3025 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Global News Desk — International Reporting &amp; Regional Analysis</title>
+  <meta id="meta-description" name="description" content="Global News Desk provides international reporting, regional dispatches, and economic analysis across World, Politics, Economy, Asia-Pacific, Middle East, Europe, Africa, and Climate." />
+  <link id="canonical-link" rel="canonical" href="https://illustrious-gumdrop-b908c6.netlify.app/" />
+
+  <!-- Open Graph & Twitter Metadata -->
+  <meta property="og:site_name" content="Global News Desk" />
+  <meta id="og-title" property="og:title" content="Global News Desk — International Reporting &amp; Regional Analysis" />
+  <meta id="og-description" property="og:description" content="International reporting, regional dispatches, and economic analysis from Global News Desk." />
+  <meta id="og-type" property="og:type" content="website" />
+  <meta id="og-url" property="og:url" content="https://illustrious-gumdrop-b908c6.netlify.app/" />
+  <meta id="og-image" property="og:image" content="https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=1200&q=80" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta id="twitter-title" name="twitter:title" content="Global News Desk — International Reporting &amp; Regional Analysis" />
+  <meta id="twitter-description" name="twitter:description" content="International reporting, regional dispatches, and economic analysis from Global News Desk." />
+
+  <!-- Editorial Typography: Playfair Display, Merriweather & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Merriweather:ital,wght@0,400;0,700;1,400&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+            serif: ['Merriweather', 'Georgia', 'serif'],
+            display: ['Playfair Display', 'Georgia', 'serif']
+          },
+          colors: {
+            desk: {
+              navy: '#0F172A',
+              slate: '#1E293B',
+              crimson: '#B91C1C',
+              crimsonHover: '#991B1B',
+              paper: '#F8FAFC'
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <!-- Dynamic Schema.org JSON-LD Structured Data -->
+  <script id="structured-data" type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "NewsMediaOrganization",
+    "name": "Global News Desk",
+    "url": "https://illustrious-gumdrop-b908c6.netlify.app/",
+    "description": "International reporting, regional dispatches, and economic analysis across World, Politics, Economy, Asia-Pacific, Middle East, Europe, Africa, and Climate."
+  }
+  </script>
+
+  <style>
+    body {
+      -webkit-font-smoothing: antialiased;
+    }
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+    @keyframes pulseBeacon {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.45; transform: scale(0.85); }
+    }
+    .live-beacon {
+      animation: pulseBeacon 2s infinite ease-in-out;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col font-sans bg-desk-paper text-desk-navy dark:bg-slate-950 dark:text-slate-100 transition-colors duration-200 selection:bg-desk-crimson selection:text-white">
+
+  <!-- ===================================================================== -->
+  <!-- STATIC BUILD-TIME NETLIFY FORM DETECTION TEMPLATE                     -->
+  <!-- Ensures Netlify's HTML parser detects form="contact" at build time    -->
+  <!-- ===================================================================== -->
+  <form name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" hidden aria-hidden="true">
+    <input type="hidden" name="form-name" value="contact" />
+    <input type="hidden" name="bot-field" />
+    <input type="text" name="name" />
+    <input type="email" name="email" />
+    <input type="text" name="subject" />
+    <textarea name="message"></textarea>
+  </form>
+
+  <!-- ===================================================================== -->
+  <!-- TOP UTILITY BAR: DATE, DEMO MODE DISCLOSURE & THEME TOGGLE            -->
+  <!-- ===================================================================== -->
+  <div class="bg-desk-navy text-slate-300 text-xs border-b border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center flex-wrap gap-2 sm:gap-3">
+        <span class="font-semibold text-white">Monday, December 7, 2026</span>
+        <span class="text-slate-600">|</span>
+        <span class="text-slate-300">Edition: International Wire (PKT)</span>
+      </div>
+
+      <div class="flex items-center gap-3">
+        <span class="inline-flex items-center gap-1.5 bg-amber-500/15 text-amber-300 border border-amber-400/30 px-2.5 py-0.5 rounded-full text-[11px] font-semibold">
+          <svg class="w-3.5 h-3.5 text-amber-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          Editorial Demo Mode — Sample Content Only
+        </span>
+
+        <button
+          id="theme-toggle-btn"
+          type="button"
+          aria-label="Toggle dark or light mode"
+          class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 text-[11px] font-medium transition-colors cursor-pointer"
+        >
+          <span id="theme-toggle-icon">Dark</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- MAIN MASTHEAD & PRIMARY NAVIGATION (GLOBAL NEWS DESK)                 -->
+  <!-- ===================================================================== -->
+  <header class="bg-white dark:bg-slate-900 border-b border-slate-200 dark:border-slate-800 sticky top-0 z-40 shadow-2xs">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Top Masthead Row -->
+      <div class="flex items-center justify-between py-4 gap-4">
+        <!-- Mobile Drawer Button -->
+        <button
+          id="mobile-menu-btn"
+          type="button"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          class="lg:hidden p-2.5 rounded-xl text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 focus:outline-none focus:ring-2 focus:ring-desk-crimson"
+        >
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+
+        <!-- Global News Desk Brand Logo -->
+        <a href="#/" onclick="navigateToRoute('/', event)" class="flex items-center gap-3 group focus:outline-none">
+          <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-desk-navy dark:bg-desk-crimson flex items-center justify-center text-white shadow-xs group-hover:bg-desk-crimson transition-colors">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+            </svg>
+          </div>
+          <div>
+            <span class="block font-display text-xl sm:text-2xl lg:text-[28px] font-extrabold tracking-tight text-desk-navy dark:text-white leading-none">
+              Global News Desk
+            </span>
+            <span class="block text-[10px] sm:text-[11px] uppercase tracking-[0.2em] text-slate-500 dark:text-slate-400 font-semibold mt-1">
+              International Reporting &amp; Regional Analysis
+            </span>
+          </div>
+        </a>
+
+        <!-- Desktop & Tablet Search Input -->
+        <div class="hidden md:flex items-center flex-1 max-w-md ml-auto">
+          <div class="relative w-full">
+            <label for="header-search-input" class="sr-only">Search Global News Desk</label>
+            <input
+              id="header-search-input"
+              type="search"
+              placeholder="Search headlines, regions, topics..."
+              class="w-full pl-10 pr-9 py-2 text-sm bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl text-slate-900 dark:text-white placeholder-slate-500 focus:bg-white dark:focus:bg-slate-950 focus:outline-none focus:ring-2 focus:ring-desk-crimson"
+            />
+            <svg class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
+            </svg>
+            <button id="clear-header-search" type="button" aria-label="Clear search" class="hidden absolute right-2.5 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-700 dark:hover:text-white p-1">
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- Quick Contact & Digest CTA (Desktop) -->
+        <div class="hidden xl:flex items-center gap-2 pl-2">
+          <a href="#/contact" onclick="navigateToRoute('/contact', event)" class="px-3.5 py-2 rounded-xl border border-slate-300 dark:border-slate-700 text-xs font-semibold text-slate-700 dark:text-slate-200 hover:border-desk-navy dark:hover:border-white transition-colors">
+            Contact Desk
+          </a>
+          <a href="#newsletter-section" class="px-3.5 py-2 rounded-xl bg-desk-crimson hover:bg-desk-crimsonHover text-white text-xs font-bold transition-colors">
+            Daily Digest
+          </a>
+        </div>
+      </div>
+
+      <!-- Primary Desktop Section Navigation Bar -->
+      <nav aria-label="Primary Sections" class="hidden lg:flex items-center justify-between border-t border-slate-100 dark:border-slate-800 py-2 text-xs xl:text-sm font-semibold overflow-x-auto no-scrollbar">
+        <ul id="desktop-nav-list" class="flex items-center space-x-1">
+          <!-- Populated dynamically by renderNavLinks() -->
+        </ul>
+        <div class="flex items-center gap-3 pl-4 shrink-0 text-xs">
+          <a href="#/contact" onclick="navigateToRoute('/contact', event)" data-route="/contact" class="route-nav-link px-2.5 py-1.5 rounded-lg text-slate-600 dark:text-slate-300 hover:text-desk-navy dark:hover:text-white">Contact</a>
+          <a href="#/privacy" onclick="navigateToRoute('/privacy', event)" data-route="/privacy" class="route-nav-link px-2.5 py-1.5 rounded-lg text-slate-600 dark:text-slate-300 hover:text-desk-navy dark:hover:text-white">Privacy</a>
+        </div>
+      </nav>
+    </div>
+
+    <!-- Mobile Navigation & Search Drawer -->
+    <div id="mobile-drawer" class="hidden lg:hidden border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 px-4 pt-3 pb-5 space-y-4">
+      <div class="relative">
+        <label for="mobile-search-input" class="sr-only">Search Global News Desk</label>
+        <input
+          id="mobile-search-input"
+          type="search"
+          placeholder="Search headlines, regions, topics..."
+          class="w-full pl-10 pr-4 py-2.5 text-sm bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-desk-crimson"
+        />
+        <svg class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
+        </svg>
+      </div>
+      <div id="mobile-nav-grid" class="grid grid-cols-2 gap-2 text-sm font-semibold">
+        <!-- Populated dynamically by renderNavLinks() -->
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================================================================== -->
+  <!-- SAMPLE WIRE TICKER (EXPLICITLY LABELED EDITORIAL DEMO CONTENT)        -->
+  <!-- ===================================================================== -->
+  <section aria-label="Sample Wire Ticker" class="bg-desk-crimson text-white border-b border-desk-crimsonHover">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2.5 flex items-center justify-between gap-3">
+      <div class="flex items-center gap-2.5 min-w-0 flex-1">
+        <span class="inline-flex items-center gap-1.5 bg-white text-desk-crimson font-extrabold text-[10px] sm:text-[11px] uppercase tracking-wider px-2.5 py-0.5 rounded shrink-0">
+          <span class="w-2 h-2 rounded-full bg-desk-crimson live-beacon"></span>
+          Sample Wire
+        </span>
+        <div id="ticker-content" class="truncate text-xs sm:text-sm font-medium">
+          <!-- Populated dynamically by renderTicker() -->
+        </div>
+      </div>
+
+      <div class="flex items-center gap-1.5 shrink-0">
+        <button type="button" onclick="stepTicker(-1)" aria-label="Previous wire item" class="p-1.5 rounded-lg bg-red-800/70 hover:bg-red-900 text-white transition-colors cursor-pointer">
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/></svg>
+        </button>
+        <button type="button" id="ticker-pause-btn" onclick="toggleTickerPause()" aria-label="Pause or resume wire ticker" class="px-2 py-1 rounded-lg bg-red-800/70 hover:bg-red-900 text-[11px] font-semibold transition-colors cursor-pointer">
+          Pause
+        </button>
+        <button type="button" onclick="stepTicker(1)" aria-label="Next wire item" class="p-1.5 rounded-lg bg-red-800/70 hover:bg-red-900 text-white transition-colors cursor-pointer">
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- VIEW 1: FEED DIRECTORY (HOME & ALL 8 DESK CATEGORY ROUTES)            -->
+  <!-- ===================================================================== -->
+  <main id="feed-directory-view" class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8">
+
+    <!-- Section Masthead Header -->
+    <section aria-labelledby="section-page-heading" class="border-b border-slate-200 dark:border-slate-800 pb-6 mb-7">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4">
+        <div class="max-w-3xl">
+          <nav aria-label="Breadcrumb" class="flex items-center space-x-2 text-xs font-medium text-slate-500 dark:text-slate-400 mb-2">
+            <a href="#/" onclick="navigateToRoute('/', event)" class="hover:text-desk-navy dark:hover:text-white">Global News Desk</a>
+            <span>/</span>
+            <span id="section-breadcrumb-label" class="text-desk-crimson font-semibold">International Edition</span>
+          </nav>
+          <h1 id="section-page-heading" class="font-display text-3xl sm:text-4xl lg:text-[42px] font-extrabold tracking-tight text-desk-navy dark:text-white leading-tight">
+            Global News Desk — International Edition
+          </h1>
+          <p id="section-page-intro" class="mt-2.5 text-sm sm:text-base text-slate-600 dark:text-slate-400 leading-relaxed">
+            International reporting, regional dispatches, and economic analysis across World, Politics, Economy, Asia-Pacific, Middle East, Europe, Africa, and Climate. All 16 stories are clearly labeled Editorial Demo Content (sample stories, not live verified breaking news).
+          </p>
+        </div>
+
+        <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl px-4 py-3 shadow-2xs shrink-0">
+          <div class="flex items-center gap-2 text-xs font-bold text-desk-navy dark:text-white">
+            <span class="w-2 h-2 rounded-full bg-amber-500"></span>
+            <span>Updated: December 7, 2026 • PKT</span>
+          </div>
+          <p id="section-count-badge" class="text-[11px] text-slate-500 dark:text-slate-400 mt-1">
+            16 Editorial Demo Stories • 8 International Desks
+          </p>
+        </div>
+      </div>
+
+      <!-- Interactive Category Filter Pills -->
+      <div class="mt-6 pt-5 border-t border-slate-200/80 dark:border-slate-800">
+        <div class="flex items-center justify-between mb-2.5">
+          <span class="text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">Filter by International Desk</span>
+          <span id="active-filter-summary" class="text-xs font-medium text-slate-600 dark:text-slate-300">Showing all 16 stories</span>
+        </div>
+        <div id="category-filter-bar" role="tablist" aria-label="News Categories" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1">
+          <!-- Populated dynamically by renderCategoryPills() -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Lead Dispatch (Visible when viewing All with empty search) -->
+    <section id="featured-hero-section" aria-labelledby="featured-lead-title" class="mb-10">
+      <div id="featured-hero-card" class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm overflow-hidden">
+        <!-- Populated dynamically by renderFeaturedHero() -->
+      </div>
+    </section>
+
+    <!-- Main Two-Column Content Grid: Latest Stories (8 cols) + Sidebar (4 cols) -->
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+
+      <!-- Left Column: Latest Stories Feed -->
+      <section aria-labelledby="latest-feed-heading" class="lg:col-span-8">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-4 mb-6 border-b-2 border-desk-navy dark:border-slate-700">
+          <div>
+            <h2 id="latest-feed-heading" class="font-display text-2xl font-bold text-desk-navy dark:text-white">
+              Latest International Dispatches
+            </h2>
+            <p id="feed-subtitle" class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">
+              Editorial Demo Content — Sample stories across all 8 regional and thematic desks
+            </p>
+          </div>
+
+          <!-- Inline Feed Search & Reset -->
+          <div class="flex items-center gap-2">
+            <div class="relative flex-1 sm:w-56">
+              <label for="feed-search-input" class="sr-only">Filter dispatches</label>
+              <input
+                id="feed-search-input"
+                type="search"
+                placeholder="Filter headlines..."
+                class="w-full pl-8 pr-3 py-1.5 text-xs bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700 rounded-lg text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-desk-crimson"
+              />
+              <svg class="w-3.5 h-3.5 text-slate-400 absolute left-2.5 top-1/2 -translate-y-1/2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
+              </svg>
+            </div>
+            <button
+              id="inline-reset-btn"
+              type="button"
+              onclick="resetAllFilters()"
+              class="hidden px-2.5 py-1.5 rounded-lg bg-slate-200 dark:bg-slate-800 text-xs font-semibold text-slate-700 dark:text-slate-200 hover:bg-desk-crimson hover:text-white transition-colors cursor-pointer"
+            >
+              Reset
+            </button>
+          </div>
+        </div>
+
+        <!-- Empty State (Shown ONLY when active search or filter genuinely returns 0 items) -->
+        <div id="empty-results-state" class="hidden bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-10 text-center">
+          <div class="w-12 h-12 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-500 flex items-center justify-center mx-auto mb-3">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+          </div>
+          <h3 class="text-lg font-bold text-desk-navy dark:text-white">No dispatches matched your filter</h3>
+          <p class="text-sm text-slate-600 dark:text-slate-400 mt-1 max-w-md mx-auto">
+            No Editorial Demo stories matched your current keyword or desk selection. Reset filters to restore all 16 stories.
+          </p>
+          <button
+            type="button"
+            onclick="resetAllFilters()"
+            class="mt-4 inline-flex items-center px-5 py-2.5 rounded-xl bg-desk-navy hover:bg-desk-crimson text-white text-sm font-semibold transition-colors cursor-pointer"
+          >
+            Reset Filters &amp; Restore All 16 Stories
+          </button>
+        </div>
+
+        <!-- Responsive Story Cards Grid -->
+        <div id="articles-grid" class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <!-- Populated dynamically by renderArticlesFeed() -->
+        </div>
+
+        <!-- Load More & Numbered Pagination -->
+        <div id="pagination-controls" class="mt-8 pt-6 border-t border-slate-200 dark:border-slate-800 flex flex-col sm:flex-row items-center justify-between gap-4">
+          <p id="pagination-status" class="text-xs font-medium text-slate-600 dark:text-slate-400">
+            Showing 1–6 of 16 stories
+          </p>
+
+          <div class="flex flex-wrap items-center gap-2">
+            <button
+              id="load-more-btn"
+              type="button"
+              onclick="loadMoreArticles()"
+              class="px-4 py-2.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700 hover:border-desk-navy dark:hover:border-white text-desk-navy dark:text-white font-semibold text-xs sm:text-sm transition-colors cursor-pointer"
+            >
+              Load More Stories
+            </button>
+            <div id="numbered-pagination" class="flex items-center gap-1.5" role="navigation" aria-label="Pagination">
+              <!-- Populated dynamically -->
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Right Sidebar: Trending Topics, Most Read & Daily Digest Newsletter -->
+      <aside aria-label="Editorial Sidebar" class="lg:col-span-4 space-y-8">
+
+        <!-- Trending World Topics -->
+        <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-6 shadow-2xs">
+          <div class="flex items-center justify-between pb-3 mb-4 border-b border-slate-200 dark:border-slate-800">
+            <h3 class="font-display text-lg font-bold text-desk-navy dark:text-white flex items-center gap-2">
+              <span class="w-2 h-2 rounded-full bg-desk-crimson"></span>
+              Trending Desk Topics
+            </h3>
+            <span class="text-[11px] font-semibold uppercase tracking-wider text-slate-400">Desks</span>
+          </div>
+
+          <div class="flex flex-wrap gap-2 mb-5">
+            <button type="button" onclick="selectCategoryFilter('World')" class="text-xs font-medium px-3 py-1.5 rounded-full bg-slate-100 dark:bg-slate-800 hover:bg-desk-navy hover:text-white text-slate-700 dark:text-slate-200 transition-colors cursor-pointer">#World</button>
+            <button type="button" onclick="selectCategoryFilter('Politics')" class="text-xs font-medium px-3 py-1.5 rounded-full bg-slate-100 dark:bg-slate-800 hover:bg-desk-navy hover:text-white text-slate-700 dark:text-slate-200 transition-colors cursor-pointer">#Politics</button>
+            <button type="button" onclick="selectCategoryFilter('Economy')" class="text-xs font-medium px-3 py-1.5 rounded-full bg-slate-100 dark:bg-slate-800 hover:bg-desk-navy hover:text-white text-slate-700 dark:text-slate-200 transition-colors cursor-pointer">#Economy</button>
+            <button type="button" onclick="selectCategoryFilter('Asia-Pacific')" class="text-xs font-medium px-3 py-1.5 rounded-full bg-slate-100 dark:bg-slate-800 hover:bg-desk-navy hover:text-white text-slate-700 dark:text-slate-200 transition-colors cursor-pointer">#AsiaPacific</button>
+            <button type="button" onclick="selectCategoryFilter('Middle East')" class="text-xs font-medium px-3 py-1.5 rounded-full bg-slate-100 dark:bg-slate-800 hover:bg-desk-navy hover:text-white text-slate-700 dark:text-slate-200 transition-colors cursor-pointer">#MiddleEast</button>
+            <button type="button" onclick="selectCategoryFilter('Europe')" class="text-xs font-medium px-3 py-1.5 rounded-full bg-slate-100 dark:bg-slate-800 hover:bg-desk-navy hover:text-white text-slate-700 dark:text-slate-200 transition-colors cursor-pointer">#Europe</button>
+            <button type="button" onclick="selectCategoryFilter('Africa')" class="text-xs font-medium px-3 py-1.5 rounded-full bg-slate-100 dark:bg-slate-800 hover:bg-desk-navy hover:text-white text-slate-700 dark:text-slate-200 transition-colors cursor-pointer">#Africa</button>
+            <button type="button" onclick="selectCategoryFilter('Climate')" class="text-xs font-medium px-3 py-1.5 rounded-full bg-slate-100 dark:bg-slate-800 hover:bg-desk-navy hover:text-white text-slate-700 dark:text-slate-200 transition-colors cursor-pointer">#Climate</button>
+          </div>
+
+          <ul id="trending-list" class="space-y-3.5 divide-y divide-slate-100 dark:divide-slate-800">
+            <!-- Populated dynamically -->
+          </ul>
+        </div>
+
+        <!-- Most Read Articles (Top 5) -->
+        <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-6 shadow-2xs">
+          <div class="flex items-center justify-between pb-3 mb-4 border-b border-slate-200 dark:border-slate-800">
+            <h3 class="font-display text-lg font-bold text-desk-navy dark:text-white">
+              Most Read Dispatches
+            </h3>
+            <span class="text-[11px] font-semibold uppercase tracking-wider text-desk-crimson">Top 5</span>
+          </div>
+
+          <ol id="most-read-list" class="space-y-4">
+            <!-- Populated dynamically -->
+          </ol>
+        </div>
+
+        <!-- Daily Digest Newsletter Subscription Card (Brevo Serverless Integration) -->
+        <div id="newsletter-section" class="bg-desk-navy text-white rounded-2xl p-6 border border-slate-800 shadow-sm">
+          <span class="inline-block text-[11px] font-bold uppercase tracking-wider text-amber-400 mb-1.5">
+            Global News Desk Briefing
+          </span>
+          <h3 class="font-display text-xl font-bold text-white">
+            Subscribe to the Daily Digest
+          </h3>
+          <p class="mt-2 text-xs text-slate-300 leading-relaxed">
+            Receive international summaries and regional briefing notes from Global News Desk. Subscriptions are processed securely via our server-side Brevo endpoint (<code>/.netlify/functions/newsletter</code>).
+          </p>
+
+          <form id="newsletter-form" class="mt-4 space-y-3" novalidate>
+            <div>
+              <label for="newsletter-email" class="sr-only">Email address</label>
+              <input
+                id="newsletter-email"
+                name="email"
+                type="email"
+                required
+                placeholder="Enter your email address..."
+                class="w-full px-3.5 py-2.5 rounded-xl bg-slate-900 border border-slate-700 text-sm text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-desk-crimson"
+              />
+            </div>
+            <button
+              id="newsletter-submit-btn"
+              type="submit"
+              class="w-full py-2.5 px-4 rounded-xl bg-desk-crimson hover:bg-desk-crimsonHover text-white text-sm font-bold transition-colors cursor-pointer"
+            >
+              Subscribe to Daily Digest
+            </button>
+          </form>
+
+          <div id="newsletter-feedback" role="status" aria-live="polite" class="hidden mt-3 text-xs p-3 rounded-xl leading-relaxed"></div>
+
+          <p class="mt-3 text-[11px] text-slate-400 leading-relaxed">
+            Unsubscribe anytime using the 1-click link in every email footer or by emailing <a href="mailto:huzaimak545@gmail.com" class="underline text-slate-200 hover:text-white">huzaimak545@gmail.com</a>. Read our <a href="#/privacy" onclick="navigateToRoute('/privacy', event)" class="underline text-slate-200 hover:text-white">Privacy Policy</a>.
+          </p>
+        </div>
+
+      </aside>
+    </div>
+  </main>
+
+  <!-- ===================================================================== -->
+  <!-- VIEW 2: ARTICLE DETAIL PAGE (/article/:slug)                          -->
+  <!-- ===================================================================== -->
+  <article id="article-detail-view" class="hidden flex-1 max-w-5xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-10">
+    <!-- Top Return & Breadcrumb -->
+    <div class="flex flex-wrap items-center justify-between gap-4 pb-5 mb-6 border-b border-slate-200 dark:border-slate-800">
+      <button
+        type="button"
+        onclick="navigateToRoute('/')"
+        class="inline-flex items-center gap-2 text-sm font-semibold text-desk-navy dark:text-white hover:text-desk-crimson bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700 px-4 py-2 rounded-xl transition-colors cursor-pointer"
+      >
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"/></svg>
+        <span>Back to Global News Desk</span>
+      </button>
+
+      <nav aria-label="Article Breadcrumb" class="flex items-center gap-2 text-xs text-slate-500 dark:text-slate-400">
+        <a href="#/" onclick="navigateToRoute('/', event)" class="hover:text-desk-navy dark:hover:text-white">Home</a>
+        <span>/</span>
+        <span id="detail-breadcrumb-cat" class="font-semibold text-desk-crimson">Category</span>
+      </nav>
+    </div>
+
+    <!-- Article Header -->
+    <header class="max-w-3xl mx-auto">
+      <div class="flex flex-wrap items-center gap-2.5 mb-4">
+        <span id="detail-category" class="bg-desk-crimson text-white text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-md">
+          World
+        </span>
+        <span class="bg-amber-50 dark:bg-amber-950/60 text-amber-800 dark:text-amber-300 border border-amber-300/70 dark:border-amber-500/30 text-xs font-semibold px-2.5 py-1 rounded-md">
+          Editorial Demo Content — Sample Story (Not Live Verified News)
+        </span>
+        <span id="detail-readtime" class="text-xs font-medium text-slate-500 dark:text-slate-400">
+          5 min read
+        </span>
+      </div>
+
+      <h1 id="detail-headline" class="font-display text-3xl sm:text-4xl lg:text-[42px] font-extrabold text-desk-navy dark:text-white leading-tight">
+        Multilateral Maritime Working Group Advances New Port Transparency Protocol
+      </h1>
+
+      <p id="detail-summary" class="mt-4 text-lg sm:text-xl text-slate-600 dark:text-slate-300 leading-relaxed">
+        Port authorities and maritime insurers outline a coordinated inspection and digital manifest framework to reduce bottlenecks along high-traffic shipping lanes.
+      </p>
+
+      <!-- Bureau Attribution, Dates & Social Sharing -->
+      <div class="mt-6 pt-5 pb-5 border-y border-slate-200 dark:border-slate-800 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <div class="flex items-center gap-3.5">
+          <div class="w-11 h-11 rounded-full bg-desk-navy dark:bg-desk-crimson text-white flex items-center justify-center font-bold text-xs shrink-0">
+            GND
+          </div>
+          <div>
+            <p id="detail-author" class="text-sm font-bold text-desk-navy dark:text-white">Global News Desk — Sample Editorial Bureau</p>
+            <div class="flex flex-wrap items-center gap-2 text-xs text-slate-500 dark:text-slate-400 mt-1">
+              <span id="detail-pub-date">Published: December 7, 2026</span>
+              <span>•</span>
+              <span id="detail-upd-date">Updated: December 7, 2026</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Share Buttons -->
+        <div class="flex items-center gap-2" aria-label="Share this dispatch">
+          <span class="text-xs font-semibold text-slate-500 dark:text-slate-400 mr-1">Share:</span>
+          <button type="button" id="detail-copy-link-btn" class="px-3 py-2 rounded-lg bg-slate-100 dark:bg-slate-800 hover:bg-desk-navy hover:text-white text-slate-700 dark:text-slate-200 text-xs font-semibold transition-colors cursor-pointer">
+            Copy Link
+          </button>
+          <a id="detail-share-x" href="#" target="_blank" rel="noopener noreferrer" class="p-2 rounded-lg bg-slate-100 dark:bg-slate-800 hover:bg-desk-navy hover:text-white text-slate-700 dark:text-slate-200 transition-colors" aria-label="Share on X">
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+          <a id="detail-share-linkedin" href="#" target="_blank" rel="noopener noreferrer" class="p-2 rounded-lg bg-slate-100 dark:bg-slate-800 hover:bg-desk-navy hover:text-white text-slate-700 dark:text-slate-200 transition-colors" aria-label="Share on LinkedIn">
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Featured Image -->
+    <figure class="max-w-4xl mx-auto my-8">
+      <div class="rounded-2xl overflow-hidden bg-slate-200 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 aspect-[16/9]">
+        <img id="detail-image" src="https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=1200&q=80" alt="International conference chamber" class="w-full h-full object-cover" />
+      </div>
+      <figcaption class="mt-2.5 flex flex-col sm:flex-row sm:items-center justify-between gap-1 text-xs text-slate-500 dark:text-slate-400 px-1">
+        <span id="detail-image-caption">Delegates convene during a multilateral working session on maritime trade governance.</span>
+        <span id="detail-image-credit" class="font-medium text-slate-600 dark:text-slate-300">Credit: Global News Desk / Unsplash Archive</span>
+      </figcaption>
+    </figure>
+
+    <!-- Full Editorial Body -->
+    <div id="detail-body" class="max-w-3xl mx-auto font-serif text-slate-800 dark:text-slate-200 text-base sm:text-[17.5px] leading-[1.85] space-y-6">
+      <!-- Populated dynamically -->
+    </div>
+
+    <!-- Source Attribution & Sample Disclosure -->
+    <aside aria-label="Source Attribution" class="max-w-3xl mx-auto mt-10 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-6">
+      <h2 class="text-xs font-bold uppercase tracking-wider text-desk-navy dark:text-white mb-2.5">
+        Source Attribution &amp; Editorial Disclosure
+      </h2>
+      <ul id="detail-sources" class="list-disc list-inside text-xs sm:text-sm text-slate-600 dark:text-slate-300 space-y-1.5">
+        <!-- Populated dynamically -->
+      </ul>
+    </aside>
+
+    <!-- Related International Coverage -->
+    <section aria-labelledby="related-stories-heading" class="max-w-5xl mx-auto mt-14 pt-8 border-t-2 border-desk-navy dark:border-slate-700">
+      <div class="flex items-center justify-between mb-6">
+        <h2 id="related-stories-heading" class="font-display text-2xl font-bold text-desk-navy dark:text-white">
+          Related International Coverage
+        </h2>
+        <button type="button" onclick="navigateToRoute('/')" class="text-xs font-bold uppercase tracking-wider text-desk-crimson hover:underline cursor-pointer">
+          View All 16 Stories &rarr;
+        </button>
+      </div>
+      <div id="detail-related-grid" class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <!-- Populated dynamically -->
+      </div>
+    </section>
+  </article>
+
+  <!-- ===================================================================== -->
+  <!-- VIEW 3: CONTACT US PAGE (/contact)                                    -->
+  <!-- ===================================================================== -->
+  <section id="contact-view" class="hidden flex-1 max-w-5xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
+    <div class="mb-8 pb-6 border-b border-slate-200 dark:border-slate-800">
+      <nav aria-label="Breadcrumb" class="flex items-center space-x-2 text-xs font-medium text-slate-500 dark:text-slate-400 mb-2">
+        <a href="#/" onclick="navigateToRoute('/', event)" class="hover:text-desk-navy dark:hover:text-white">Home</a>
+        <span>/</span>
+        <span class="text-desk-crimson font-semibold">Contact</span>
+      </nav>
+      <h1 class="font-display text-3xl sm:text-4xl font-extrabold text-desk-navy dark:text-white tracking-tight">
+        Contact Global News Desk
+      </h1>
+      <p class="mt-2.5 text-sm sm:text-base text-slate-600 dark:text-slate-400 max-w-2xl leading-relaxed">
+        Reach our editorial desk for corrections, press inquiries, syndication permissions, or feedback regarding Global News Desk.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+      <!-- Left Column: Official Contact Email & Netlify Forms Configuration Note -->
+      <div class="lg:col-span-5 space-y-6">
+        <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-6 shadow-2xs">
+          <span class="text-[11px] font-bold uppercase tracking-wider text-desk-crimson">Official Editorial Email</span>
+          <h2 class="font-display text-xl font-bold text-desk-navy dark:text-white mt-1">
+            Direct Desk Correspondence
+          </h2>
+          <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 mt-2 leading-relaxed">
+            For direct correspondence, click the official email address below to launch your mail client or copy it to your clipboard:
+          </p>
+
+          <div class="mt-4 p-3.5 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 flex items-center justify-between gap-2">
+            <a
+              href="mailto:huzaimak545@gmail.com"
+              class="text-sm font-bold text-desk-navy dark:text-white hover:text-desk-crimson underline decoration-slate-300 underline-offset-4 break-all"
+            >
+              huzaimak545@gmail.com
+            </a>
+            <button
+              type="button"
+              onclick="copyTextToClipboard('huzaimak545@gmail.com', 'Official email copied to clipboard')"
+              class="px-2.5 py-1.5 rounded-lg bg-white dark:bg-slate-800 border border-slate-300 dark:border-slate-700 text-xs font-semibold text-slate-700 dark:text-slate-200 hover:border-desk-navy shrink-0 cursor-pointer"
+            >
+              Copy
+            </button>
+          </div>
+        </div>
+
+        <div class="bg-slate-900 text-slate-200 rounded-2xl p-6 border border-slate-800 space-y-3">
+          <h3 class="font-display text-base font-bold text-white">Netlify Forms &amp; Notification Setup</h3>
+          <p class="text-xs text-slate-300 leading-relaxed">
+            This form uses <code>data-netlify="true"</code> with <code>name="contact"</code>, a hidden <code>form-name</code> input, and honeypot spam filtering (<code>bot-field</code>) so Netlify detects and stores submissions upon deployment.
+          </p>
+          <p class="text-xs text-amber-300/95 leading-relaxed bg-amber-950/50 border border-amber-500/30 rounded-lg p-2.5">
+            <strong>Post-Deploy Step Required:</strong> Email notifications to <strong>huzaimak545@gmail.com</strong> must be activated in <strong>Netlify Dashboard &rarr; Forms &rarr; contact &rarr; Notifications</strong> after publishing.
+          </p>
+        </div>
+      </div>
+
+      <!-- Right Column: Validated Contact Form -->
+      <div class="lg:col-span-7 bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-6 sm:p-8 shadow-2xs">
+        <h2 class="font-display text-xl font-bold text-desk-navy dark:text-white mb-1">
+          Send a Message to the Desk
+        </h2>
+        <p class="text-xs text-slate-500 dark:text-slate-400 mb-6">
+          All fields are required. Submissions are sent via POST in <code>application/x-www-form-urlencoded</code> format.
+        </p>
+
+        <form
+          id="contact-form"
+          name="contact"
+          method="POST"
+          data-netlify="true"
+          netlify-honeypot="bot-field"
+          novalidate
+          class="space-y-4"
+        >
+          <input type="hidden" name="form-name" value="contact" />
+
+          <!-- Spam Honeypot Field -->
+          <p class="hidden" aria-hidden="true">
+            <label>Do not fill this out if you are human: <input name="bot-field" id="contact-bot-field" tabindex="-1" autocomplete="off" /></label>
+          </p>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label for="contact-name" class="block text-xs font-bold uppercase tracking-wider text-slate-700 dark:text-slate-300 mb-1.5">
+                Full Name *
+              </label>
+              <input
+                id="contact-name"
+                name="name"
+                type="text"
+                required
+                placeholder="Your full name"
+                class="w-full px-3.5 py-2.5 text-sm rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-300 dark:border-slate-700 text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-desk-crimson"
+              />
+            </div>
+
+            <div>
+              <label for="contact-email" class="block text-xs font-bold uppercase tracking-wider text-slate-700 dark:text-slate-300 mb-1.5">
+                Email Address *
+              </label>
+              <input
+                id="contact-email"
+                name="email"
+                type="email"
+                required
+                placeholder="you@example.com"
+                class="w-full px-3.5 py-2.5 text-sm rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-300 dark:border-slate-700 text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-desk-crimson"
+              />
+            </div>
+          </div>
+
+          <div>
+            <label for="contact-subject" class="block text-xs font-bold uppercase tracking-wider text-slate-700 dark:text-slate-300 mb-1.5">
+              Subject *
+            </label>
+            <input
+              id="contact-subject"
+              name="subject"
+              type="text"
+              required
+              placeholder="Editorial inquiry, correction, or feedback"
+              class="w-full px-3.5 py-2.5 text-sm rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-300 dark:border-slate-700 text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-desk-crimson"
+            />
+          </div>
+
+          <div>
+            <label for="contact-message" class="block text-xs font-bold uppercase tracking-wider text-slate-700 dark:text-slate-300 mb-1.5">
+              Message *
+            </label>
+            <textarea
+              id="contact-message"
+              name="message"
+              rows="5"
+              required
+              placeholder="Write your message here (minimum 15 characters)..."
+              class="w-full px-3.5 py-2.5 text-sm rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-300 dark:border-slate-700 text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-desk-crimson"
+            ></textarea>
+          </div>
+
+          <div class="pt-2 flex flex-wrap items-center justify-between gap-4">
+            <button
+              id="contact-submit-btn"
+              type="submit"
+              class="px-6 py-3 rounded-xl bg-desk-navy hover:bg-desk-crimson dark:bg-desk-crimson dark:hover:bg-desk-crimsonHover text-white text-sm font-bold transition-colors cursor-pointer"
+            >
+              Send Message
+            </button>
+            <span class="text-xs text-slate-500 dark:text-slate-400">
+              Or email <a href="mailto:huzaimak545@gmail.com" class="underline hover:text-desk-crimson">huzaimak545@gmail.com</a> directly
+            </span>
+          </div>
+
+          <div id="contact-feedback" role="status" aria-live="polite" class="hidden text-xs sm:text-sm p-3.5 rounded-xl leading-relaxed"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- VIEW 4: PRIVACY POLICY & UNSUBSCRIBE INSTRUCTIONS (/privacy)          -->
+  <!-- ===================================================================== -->
+  <section id="privacy-view" class="hidden flex-1 max-w-4xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
+    <div class="mb-8 pb-6 border-b border-slate-200 dark:border-slate-800">
+      <nav aria-label="Breadcrumb" class="flex items-center space-x-2 text-xs font-medium text-slate-500 dark:text-slate-400 mb-2">
+        <a href="#/" onclick="navigateToRoute('/', event)" class="hover:text-desk-navy dark:hover:text-white">Home</a>
+        <span>/</span>
+        <span class="text-desk-crimson font-semibold">Privacy Policy</span>
+      </nav>
+      <h1 class="font-display text-3xl sm:text-4xl font-extrabold text-desk-navy dark:text-white tracking-tight">
+        Privacy Policy &amp; Subscriber Rights
+      </h1>
+      <p class="mt-2 text-xs text-slate-500 dark:text-slate-400">
+        Effective Date: December 7, 2026 • Publication: Global News Desk
+      </p>
+    </div>
+
+    <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-6 sm:p-8 space-y-6 text-sm sm:text-base text-slate-700 dark:text-slate-300 leading-relaxed">
+      <div>
+        <h2 class="font-display text-xl font-bold text-desk-navy dark:text-white mb-2">1. Information We Collect</h2>
+        <p>
+          Global News Desk collects personal information only when you voluntarily provide it through two channels: (a) submitting your email address to subscribe to our Daily Digest newsletter, and (b) submitting your name, email address, subject, and message via our Contact Us page.
+        </p>
+      </div>
+
+      <div>
+        <h2 class="font-display text-xl font-bold text-desk-navy dark:text-white mb-2">2. Daily Digest Newsletter &amp; Brevo Processing</h2>
+        <p>
+          Newsletter signups are transmitted over HTTPS to a server-side Netlify Function (<code>/.netlify/functions/newsletter</code>) and stored in our subscriber list managed via <strong>Brevo</strong>. Your email address is used strictly to deliver Global News Desk briefings and is never sold or rented to third parties. API credentials remain encrypted in server-side environment variables and are never exposed in client-side code.
+        </p>
+      </div>
+
+      <div id="unsubscribe-instructions" class="p-5 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800">
+        <h2 class="font-display text-lg font-bold text-desk-navy dark:text-white mb-2">3. How to Unsubscribe</h2>
+        <p class="text-sm mb-2">
+          You may opt out of the Global News Desk Daily Digest at any time using either of these methods:
+        </p>
+        <ul class="list-disc list-inside text-sm space-y-1.5">
+          <li><strong>One-Click Email Unsubscribe:</strong> Click the <em>Unsubscribe</em> link located in the footer of any Daily Digest email delivered via Brevo for immediate removal.</li>
+          <li><strong>Direct Desk Request:</strong> Send an email with the subject <em>"Unsubscribe"</em> to <a href="mailto:huzaimak545@gmail.com" class="font-semibold text-desk-crimson underline">huzaimak545@gmail.com</a>, and your address will be removed promptly.</li>
+        </ul>
+      </div>
+
+      <div>
+        <h2 class="font-display text-xl font-bold text-desk-navy dark:text-white mb-2">4. Contact Form Submissions</h2>
+        <p>
+          Messages submitted through the Contact Us page are processed via Netlify Forms with built-in spam filtering so our editorial desk can respond to your inquiry.
+        </p>
+      </div>
+
+      <div>
+        <h2 class="font-display text-xl font-bold text-desk-navy dark:text-white mb-2">5. Editorial Demo Content Disclosure</h2>
+        <p>
+          All 16 articles currently published in this edition are clearly labeled <strong>Editorial Demo Content</strong> (illustrative sample articles created for layout and system verification, not live verified breaking news).
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- SITE FOOTER (STRICT GLOBAL NEWS DESK BRANDING)                        -->
+  <!-- ===================================================================== -->
+  <footer class="bg-desk-navy text-slate-300 border-t border-slate-800 mt-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-8 pb-10 border-b border-slate-800">
+        <!-- Brand Column -->
+        <div class="lg:col-span-5">
+          <a href="#/" onclick="navigateToRoute('/', event)" class="inline-flex items-center gap-3">
+            <div class="w-9 h-9 rounded-lg bg-desk-crimson flex items-center justify-center text-white">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+              </svg>
+            </div>
+            <span class="font-display text-2xl font-extrabold text-white tracking-tight">Global News Desk</span>
+          </a>
+          <p class="mt-4 text-sm text-slate-400 leading-relaxed max-w-md">
+            International reporting, regional dispatches, and economic analysis. All 16 stories in this preview edition are clearly labeled Editorial Demo Content.
+          </p>
+          <p class="mt-3 text-xs text-slate-400">
+            Official Desk Email: <a href="mailto:huzaimak545@gmail.com" class="text-white underline hover:text-amber-300">huzaimak545@gmail.com</a>
+          </p>
+        </div>
+
+        <!-- International Desks -->
+        <div class="lg:col-span-4">
+          <h3 class="text-xs font-bold uppercase tracking-wider text-white mb-4">International Desks</h3>
+          <ul class="grid grid-cols-2 gap-2.5 text-sm">
+            <li><a href="#/world" onclick="navigateToRoute('/world', event)" class="text-slate-400 hover:text-white transition-colors">World</a></li>
+            <li><a href="#/politics" onclick="navigateToRoute('/politics', event)" class="text-slate-400 hover:text-white transition-colors">Politics</a></li>
+            <li><a href="#/economy" onclick="navigateToRoute('/economy', event)" class="text-slate-400 hover:text-white transition-colors">Economy</a></li>
+            <li><a href="#/asia-pacific" onclick="navigateToRoute('/asia-pacific', event)" class="text-slate-400 hover:text-white transition-colors">Asia-Pacific</a></li>
+            <li><a href="#/middle-east" onclick="navigateToRoute('/middle-east', event)" class="text-slate-400 hover:text-white transition-colors">Middle East</a></li>
+            <li><a href="#/europe" onclick="navigateToRoute('/europe', event)" class="text-slate-400 hover:text-white transition-colors">Europe</a></li>
+            <li><a href="#/africa" onclick="navigateToRoute('/africa', event)" class="text-slate-400 hover:text-white transition-colors">Africa</a></li>
+            <li><a href="#/climate" onclick="navigateToRoute('/climate', event)" class="text-slate-400 hover:text-white transition-colors">Climate</a></li>
+          </ul>
+        </div>
+
+        <!-- Navigation, Legal & Pre-Deploy QA -->
+        <div class="lg:col-span-3">
+          <h3 class="text-xs font-bold uppercase tracking-wider text-white mb-4">Desk &amp; Policies</h3>
+          <ul class="space-y-2.5 text-sm">
+            <li><a href="#/" onclick="navigateToRoute('/', event)" class="text-slate-400 hover:text-white transition-colors">Home</a></li>
+            <li><a href="#/contact" onclick="navigateToRoute('/contact', event)" class="text-slate-400 hover:text-white transition-colors">Contact Us</a></li>
+            <li><a href="#/privacy" onclick="navigateToRoute('/privacy', event)" class="text-slate-400 hover:text-white transition-colors">Privacy Policy &amp; Unsubscribe</a></li>
+            <li>
+              <button
+                type="button"
+                onclick="toggleQaModal(true)"
+                class="text-left text-amber-300 hover:text-amber-200 text-xs font-semibold underline underline-offset-4 cursor-pointer"
+              >
+                Deployment Config &amp; Safe QA Suite
+              </button>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+        <p>&copy; 2026 Global News Desk. All rights reserved.</p>
+        <p>Editorial Demo Content Edition — Staging target: https://illustrious-gumdrop-b908c6.netlify.app/</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================================================================== -->
+  <!-- BACK-TO-TOP BUTTON & TOAST NOTIFICATION                               -->
+  <!-- ===================================================================== -->
+  <button
+    id="back-to-top-btn"
+    type="button"
+    onclick="window.scrollTo({ top: 0, behavior: 'smooth' })"
+    aria-label="Back to top"
+    class="hidden fixed bottom-5 left-5 z-40 p-3 rounded-full bg-desk-navy dark:bg-desk-crimson text-white shadow-lg border border-slate-700 hover:bg-desk-crimson transition-colors cursor-pointer"
+  >
+    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 15l7-7 7 7"/></svg>
+  </button>
+
+  <div id="toast-notification" role="status" aria-live="polite" class="fixed bottom-5 right-5 z-50 hidden items-center gap-2.5 bg-desk-navy text-white text-xs sm:text-sm font-medium px-4 py-3 rounded-xl shadow-lg border border-slate-700">
+    <svg class="w-4 h-4 text-emerald-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+    <span id="toast-message">Action completed</span>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- DEPLOYMENT CONFIG & SAFE QA SUITE MODAL                               -->
+  <!-- ===================================================================== -->
+  <div id="qa-modal" role="dialog" aria-modal="true" aria-labelledby="qa-modal-title" class="hidden fixed inset-0 z-50 bg-slate-950/75 backdrop-blur-xs p-4 overflow-y-auto">
+    <div class="max-w-4xl mx-auto my-8 bg-white dark:bg-slate-950 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-2xl p-6 sm:p-8 space-y-6">
+      <div class="flex items-center justify-between border-b border-slate-200 dark:border-slate-800 pb-4">
+        <div>
+          <span class="text-[11px] font-bold uppercase tracking-wider text-desk-crimson">Global News Desk — Pre-Production Verification</span>
+          <h2 id="qa-modal-title" class="font-display text-2xl font-bold text-desk-navy dark:text-white">
+            Deployment Config &amp; Safe QA Suite
+          </h2>
+        </div>
+        <button type="button" onclick="toggleQaModal(false)" class="p-2 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 hover:bg-slate-200 cursor-pointer" aria-label="Close modal">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+
+      <!-- 1. Multi-Surface Non-Mutating QA Audit -->
+      <div class="bg-slate-50 dark:bg-slate-900 p-4 rounded-xl border border-slate-200 dark:border-slate-800">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+          <div>
+            <h3 class="text-sm font-bold text-desk-navy dark:text-white">1. Multi-Surface QA Audit (<code>PASS</code> / <code>FAIL</code> / <code>PENDING BACKEND</code>)</h3>
+            <p class="text-xs text-slate-500 dark:text-slate-400">Verifies strict Global News Desk branding, all 16 Editorial Demo stories, all 12 routes, Netlify Form markup, safe GET newsletter health-check, and runtime console errors.</p>
+          </div>
+          <button type="button" onclick="runClientQaSuite()" class="px-3 py-1.5 rounded-lg bg-desk-navy text-white text-xs font-semibold hover:bg-desk-crimson cursor-pointer">
+            Re-Run QA Checks
+          </button>
+        </div>
+        <ul id="qa-results-list" class="space-y-1.5 text-xs font-mono">
+          <!-- Populated dynamically -->
+        </ul>
+      </div>
+
+      <!-- 2. Safe Non-Mutating Newsletter Health-Check -->
+      <div class="bg-slate-50 dark:bg-slate-900 p-4 rounded-xl border border-slate-200 dark:border-slate-800 space-y-3">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <h3 class="text-sm font-bold text-desk-navy dark:text-white">2. Safe Newsletter Health-Check (<code>GET /.netlify/functions/newsletter</code>)</h3>
+            <p class="text-xs text-slate-500 dark:text-slate-400">
+              Validates endpoint availability &amp; environment variable status without subscribing any fake email address.
+            </p>
+          </div>
+          <button type="button" onclick="runSafeNewsletterHealthCheck()" class="px-3.5 py-1.5 rounded-lg bg-desk-crimson text-white text-xs font-bold hover:bg-desk-crimsonHover cursor-pointer">
+            Run Safe Health-Check
+          </button>
+        </div>
+        <div id="newsletter-test-results" class="font-mono text-xs bg-white dark:bg-slate-950 p-3.5 rounded-lg border border-slate-200 dark:border-slate-800 space-y-1 text-slate-700 dark:text-slate-300">
+          Click "Run Safe Health-Check" to inspect endpoint readiness safely.
+        </div>
+      </div>
+
+      <!-- 3. Complete Serverless Function: netlify/functions/newsletter.js -->
+      <div>
+        <div class="flex items-center justify-between mb-1.5">
+          <h3 class="text-sm font-bold text-desk-navy dark:text-white">3. Serverless Function: <code>netlify/functions/newsletter.js</code> (Brevo v3)</h3>
+          <button type="button" onclick="copyElementText('brevo-fn-code')" class="text-xs font-semibold text-desk-crimson hover:underline cursor-pointer">Copy Function</button>
+        </div>
+        <pre id="brevo-fn-code" class="text-[11px] leading-relaxed bg-slate-900 text-slate-100 p-4 rounded-xl overflow-x-auto font-mono">/**
+ * Netlify Serverless Function: netlify/functions/newsletter.js
+ * Endpoint: GET &amp; POST /.netlify/functions/newsletter
+ * Required Env Vars: BREVO_API_KEY, BREVO_LIST_ID (server-side only)
+ */
+const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+exports.handler = async function (event) {
+  const headers = {
+    "Content-Type": "application/json",
+    "Access-Control-Allow-Origin": "*",
+    "Access-Control-Allow-Headers": "Content-Type",
+    "Access-Control-Allow-Methods": "GET, POST, OPTIONS"
+  };
+
+  if (event.httpMethod === "OPTIONS") {
+    return { statusCode: 204, headers, body: "" };
+  }
+
+  const apiKey = process.env.BREVO_API_KEY;
+  const listId = Number(process.env.BREVO_LIST_ID);
+  const credentialsConfigured = Boolean(apiKey &amp;&amp; Number.isInteger(listId) &amp;&amp; listId &gt; 0);
+
+  let payload = {};
+  if (event.body) {
+    try {
+      payload = JSON.parse(event.body);
+    } catch (e) {
+      return {
+        statusCode: 400,
+        headers,
+        body: JSON.stringify({ status: "invalid_json", message: "Malformed JSON payload." })
+      };
+    }
+  }
+
+  // Non-mutating health check (GET or { healthCheck: true })
+  if (event.httpMethod === "GET" || payload.healthCheck === true) {
+    if (!credentialsConfigured) {
+      return {
+        statusCode: 503,
+        headers,
+        body: JSON.stringify({
+          status: "pending_backend",
+          configured: false,
+          message: "Endpoint reachable, but BREVO_API_KEY or BREVO_LIST_ID is missing in Netlify."
+        })
+      };
+    }
+    return {
+      statusCode: 200,
+      headers,
+      body: JSON.stringify({
+        status: "healthy",
+        configured: true,
+        message: "Newsletter endpoint healthy and Brevo credentials configured (0 subscribers mutated)."
+      })
+    };
+  }
+
+  if (event.httpMethod !== "POST") {
+    return {
+      statusCode: 405,
+      headers,
+      body: JSON.stringify({ status: "method_not_allowed", message: "Method Not Allowed" })
+    };
+  }
+
+  const email = String(payload.email || "").trim().toLowerCase();
+  if (!email || !EMAIL_REGEX.test(email)) {
+    return {
+      statusCode: 400,
+      headers,
+      body: JSON.stringify({ status: "invalid_email", message: "Please provide a valid email address." })
+    };
+  }
+
+  if (!credentialsConfigured) {
+    return {
+      statusCode: 503,
+      headers,
+      body: JSON.stringify({
+        status: "unconfigured",
+        message: "Newsletter setup is pending: configure BREVO_API_KEY and BREVO_LIST_ID in Netlify."
+      })
+    };
+  }
+
+  try {
+    // 1. Check existing contact in Brevo to prevent duplicates
+    const lookupRes = await fetch(`https://api.brevo.com/v3/contacts/${encodeURIComponent(email)}`, {
+      method: "GET",
+      headers: { "api-key": apiKey, Accept: "application/json" }
+    });
+
+    if (lookupRes.ok) {
+      const existing = await lookupRes.json();
+      if (Array.isArray(existing.listIds) &amp;&amp; existing.listIds.includes(listId)) {
+        return {
+          statusCode: 409,
+          headers,
+          body: JSON.stringify({
+            status: "already_subscribed",
+            alreadySubscribed: true,
+            message: "This email address is already subscribed to the Global News Desk Daily Digest."
+          })
+        };
+      }
+    }
+
+    // 2. Create or add contact to Brevo list
+    const createRes = await fetch("https://api.brevo.com/v3/contacts", {
+      method: "POST",
+      headers: {
+        "api-key": apiKey,
+        "Content-Type": "application/json",
+        Accept: "application/json"
+      },
+      body: JSON.stringify({
+        email,
+        listIds: [listId],
+        updateEnabled: false
+      })
+    });
+
+    const createData = await createRes.json().catch(() => ({}));
+
+    if (createRes.status === 201 || createRes.status === 204) {
+      return {
+        statusCode: 201,
+        headers,
+        body: JSON.stringify({ status: "subscribed", alreadySubscribed: false, message: "Subscription confirmed via Brevo." })
+      };
+    }
+
+    if (createRes.status === 400 &amp;&amp; createData.code === "duplicate_parameter") {
+      return {
+        statusCode: 409,
+        headers,
+        body: JSON.stringify({ status: "already_subscribed", alreadySubscribed: true, message: "Email is already subscribed." })
+      };
+    }
+
+    return {
+      statusCode: 502,
+      headers,
+      body: JSON.stringify({ status: "provider_error", message: createData.message || "Brevo API rejected request." })
+    };
+  } catch (networkErr) {
+    return {
+      statusCode: 502,
+      headers,
+      body: JSON.stringify({ status: "network_error", message: "Failed to reach Brevo API." })
+    };
+  }
+};</pre>
+      </div>
+
+      <!-- 4. Redirects, robots.txt & sitemap.xml -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <div>
+          <div class="flex items-center justify-between mb-1.5">
+            <h3 class="text-sm font-bold text-desk-navy dark:text-white">4A. <code>netlify.toml</code>, <code>_redirects</code> &amp; <code>robots.txt</code></h3>
+            <button type="button" onclick="copyElementText('netlify-toml-code')" class="text-xs font-semibold text-desk-crimson hover:underline cursor-pointer">Copy</button>
+          </div>
+          <pre id="netlify-toml-code" class="text-[11px] leading-relaxed bg-slate-900 text-slate-100 p-4 rounded-xl overflow-x-auto font-mono"># _redirects
+/*    /index.html   200
+
+# netlify.toml
+[build]
+  publish = "."
+  functions = "netlify/functions"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+# robots.txt
+User-agent: *
+Allow: /
+Sitemap: https://illustrious-gumdrop-b908c6.netlify.app/sitemap.xml</pre>
+        </div>
+
+        <div>
+          <div class="flex items-center justify-between mb-1.5">
+            <h3 class="text-sm font-bold text-desk-navy dark:text-white">4B. <code>sitemap.xml</code></h3>
+            <button type="button" onclick="copyElementText('sitemap-xml-code')" class="text-xs font-semibold text-desk-crimson hover:underline cursor-pointer">Copy</button>
+          </div>
+          <pre id="sitemap-xml-code" class="text-[11px] leading-relaxed bg-slate-900 text-slate-100 p-4 rounded-xl overflow-x-auto font-mono"><!-- Generated dynamically --></pre>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- APPLICATION DATA, ROUTING & INTERACTIVE CONTROLLERS                   -->
+  <!-- ===================================================================== -->
+  <script>
+    const PRODUCTION_SITE_URL = 'https://illustrious-gumdrop-b908c6.netlify.app';
+
+    /**
+     * Route Configuration (11 Named Routes + /article/:slug = 12 Total Routes)
+     */
+    const ROUTES = {
+      '/': {
+        category: 'All',
+        title: 'Global News Desk — International Reporting & Regional Analysis',
+        heading: 'Global News Desk — International Edition',
+        breadcrumb: 'International Edition',
+        intro: 'International reporting, regional dispatches, and economic analysis across World, Politics, Economy, Asia-Pacific, Middle East, Europe, Africa, and Climate. All 16 stories are clearly labeled Editorial Demo Content (sample stories, not live verified breaking news).'
+      },
+      '/world': {
+        category: 'World',
+        title: 'World Desk — Global News Desk',
+        heading: 'World Desk',
+        breadcrumb: 'World',
+        intro: 'Multilateral diplomacy, maritime governance, and cross-border institutional reporting from Global News Desk. Labeled Editorial Demo Content.'
+      },
+      '/politics': {
+        category: 'Politics',
+        title: 'International Politics — Global News Desk',
+        heading: 'International Politics',
+        breadcrumb: 'Politics',
+        intro: 'Parliamentary governance, regulatory treaties, and public-policy developments across international capitals. Labeled Editorial Demo Content.'
+      },
+      '/economy': {
+        category: 'Economy',
+        title: 'Global Economy — Global News Desk',
+        heading: 'Global Economy',
+        breadcrumb: 'Economy',
+        intro: 'Cross-border payment infrastructure, industrial supply chains, and trade logistics analysis. Labeled Editorial Demo Content.'
+      },
+      '/asia-pacific': {
+        category: 'Asia-Pacific',
+        title: 'Asia-Pacific Desk — Global News Desk',
+        heading: 'Asia-Pacific',
+        breadcrumb: 'Asia-Pacific',
+        intro: 'Semiconductor packaging hubs, Eurasian rail-ferry corridors, and regional manufacturing across Asia-Pacific. Labeled Editorial Demo Content.'
+      },
+      '/middle-east': {
+        category: 'Middle East',
+        title: 'Middle East Desk — Global News Desk',
+        heading: 'Middle East',
+        breadcrumb: 'Middle East',
+        intro: 'Solar-powered desalination grids, regional interconnectors, and sustainable aviation hubs across the Middle East. Labeled Editorial Demo Content.'
+      },
+      '/europe': {
+        category: 'Europe',
+        title: 'Europe Desk — Global News Desk',
+        heading: 'Europe',
+        breadcrumb: 'Europe',
+        intro: 'Cross-border rail signaling upgrades, industrial modernization, and European infrastructure coordination. Labeled Editorial Demo Content.'
+      },
+      '/africa': {
+        category: 'Africa',
+        title: 'Africa Desk — Global News Desk',
+        heading: 'Africa',
+        breadcrumb: 'Africa',
+        intro: 'East African cold-chain dry ports, regional logistics corridors, and digital public infrastructure across Africa. Labeled Editorial Demo Content.'
+      },
+      '/climate': {
+        category: 'Climate',
+        title: 'Climate & Environment — Global News Desk',
+        heading: 'Climate & Environment',
+        breadcrumb: 'Climate',
+        intro: 'Meshed offshore wind interconnectors, polar meteorological buoys, and clean-grid resilience. Labeled Editorial Demo Content.'
+      },
+      '/contact': {
+        view: 'contact',
+        title: 'Contact Us — Global News Desk'
+      },
+      '/privacy': {
+        view: 'privacy',
+        title: 'Privacy Policy & Unsubscribe Instructions — Global News Desk'
+      }
+    };
+
+    const CATEGORY_LIST = [
+      'All',
+      'World',
+      'Politics',
+      'Economy',
+      'Asia-Pacific',
+      'Middle East',
+      'Europe',
+      'Africa',
+      'Climate'
+    ];
+
+    /**
+     * All 16 Editorial Demo Content Stories (2 per desk across all 8 desks)
+     * Clearly labeled as sample stories — never presented as live verified breaking news.
+     */
+    const EDITORIAL_DEMO_ARTICLES = [
+      {
+        id: 'gnd-01',
+        slug: 'geneva-maritime-shipping-corridor-protocol',
+        featured: true,
+        mostReadRank: 1,
+        category: 'World',
+        region: 'Geneva / Global',
+        headline: 'Multilateral Maritime Working Group Advances Port Transparency and Chokepoint Safety Framework',
+        summary: 'Diplomats, port authorities, and maritime insurers meeting in Geneva outline a coordinated inspection and digital manifest protocol aimed at reducing shipping delays along high-traffic international sea lanes.',
+        author: 'Global News Desk — Sample Editorial Bureau (Geneva)',
+        publishedDate: 'December 7, 2026',
+        publishedISO: '2026-12-07T14:15:00Z',
+        updatedDate: 'December 7, 2026, 8:30 PM PKT',
+        readTime: '6 min read',
+        image: 'https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=1200&q=80',
+        imageAlt: 'International diplomatic assembly hall with delegates seated around a circular conference table',
+        imageCaption: 'Delegates convene during a multilateral working session on maritime trade governance and port logistics.',
+        imageCredit: 'Credit: Global News Desk / Unsplash Archive',
+        body: [
+          'GENEVA — Representatives from coastal states, port operators, and international maritime organizations concluded a three-day technical consultation in Geneva, presenting a draft framework focused on standardized electronic cargo manifests and early-warning navigational advisories.',
+          'According to briefing notes prepared for accredited observers, the proposal seeks to harmonize customs clearance formats across major transshipment hubs while establishing neutral incident-reporting channels for commercial vessels operating near congested maritime straits.',
+          'Trade logistics specialists note that inconsistent documentation standards remain a primary driver of port dwell times. By aligning digital port-community systems under a shared technical protocol, participating authorities aim to streamline inspection workflows without compromising safety.',
+          'Working-level committees are scheduled to review national implementation roadmaps during the first quarter of next year, with pilot data-sharing corridors planned between selected European, Asian, and Middle Eastern container terminals.'
+        ],
+        sources: [
+          'Editorial Demo Content (Sample — Not Live Verified News): Global News Desk Geneva Bureau Briefing Summary',
+          'Editorial Demo Content (Sample — Not Live Verified News): International Maritime Governance Technical Annex'
+        ]
+      },
+      {
+        id: 'gnd-02',
+        slug: 'international-humanitarian-logistics-corridor-standards',
+        featured: false,
+        mostReadRank: null,
+        category: 'World',
+        region: 'Global',
+        headline: 'International Relief Agencies Standardize Pre-Positioned Air-Bridge and Customs Clearance Protocols',
+        summary: 'Multilateral logistics coordinators publish updated rapid-transit customs templates designed to accelerate medical and shelter deliveries during regional climate emergencies.',
+        author: 'Global News Desk — Sample Editorial Bureau (Geneva)',
+        publishedDate: 'December 6, 2026',
+        publishedISO: '2026-12-06T15:00:00Z',
+        updatedDate: 'December 7, 2026, 12:15 PM PKT',
+        readTime: '5 min read',
+        image: 'https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1000&q=80',
+        imageAlt: 'Intermodal freight containers stacked at an international logistics hub',
+        imageCaption: 'Standardized pre-clearance manifests help emergency shipments move swiftly through regional transit hubs.',
+        imageCredit: 'Credit: Global News Desk / Unsplash Archive',
+        body: [
+          'GENEVA — International humanitarian supply-chain coordinators have introduced a unified set of customs pre-declaration forms aimed at preventing border bottlenecks when emergency relief supplies are dispatched across multiple jurisdictions.',
+          'Experience from recent flood and storm responses demonstrated that mismatched pharmaceutical import codes and cold-chain inspection rules often delayed critical cargo at regional transit airports.',
+          'The updated guidelines establish pre-vetted supplier registries and standardized pallet barcoding so receiving customs authorities can verify contents electronically prior to aircraft arrival.',
+          'Regional warehouse hubs in Panama, Dubai, and Kuala Lumpur are integrating the shared tracking schema into their inventory management systems.'
+        ],
+        sources: [
+          'Editorial Demo Content (Sample — Not Live Verified News): Global News Desk Humanitarian Logistics Brief',
+          'Editorial Demo Content (Sample — Not Live Verified News): Multilateral Customs Facilitation Working Note'
+        ]
+      },
+      {
+        id: 'gnd-03',
+        slug: 'digital-governance-cross-border-ai-audit-accords',
+        featured: false,
+        mostReadRank: 2,
+        category: 'Politics',
+        region: 'International',
+        headline: 'Parliamentary Committees Compare Cross-Border Algorithmic Transparency and Public Procurement Rules',
+        summary: 'Lawmakers from twenty democracies exchange model legislative clauses governing public-sector automated decision systems and independent safety evaluations.',
+        author: 'Global News Desk — Sample Editorial Bureau (London)',
+        publishedDate: 'December 7, 2026',
+        publishedISO: '2026-12-07T11:20:00Z',
+        updatedDate: 'December 7, 2026, 5:45 PM PKT',
+        readTime: '5 min read',
+        image: 'https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1000&q=80',
+        imageAlt: 'Historic legislative chamber interior with wooden benches and galleries',
+        imageCaption: 'Legislative oversight committees are aligning transparency benchmarks for public-sector digital tools.',
+        imageCredit: 'Credit: Global News Desk / Unsplash Archive',
+        body: [
+          'LONDON — Members of parliamentary science and technology committees convened in London to compare statutory frameworks governing automated software used in public administration, healthcare triage, and municipal permitting.',
+          'Delegates emphasized that while governments seek administrative efficiency, citizens require clear avenues to appeal algorithmic determinations and inspect non-proprietary evaluation criteria.',
+          'Legal scholars advising the assembly presented model procurement clauses requiring vendors supplying public agencies to document training-data provenance, bias testing, and human-in-the-loop override controls.',
+          'A comparative legislative repository will be maintained by participating parliamentary research services to assist smaller jurisdictions drafting digital governance statutes.'
+        ],
+        sources: [
+          'Editorial Demo Content (Sample — Not Live Verified News): Global News Desk Parliamentary Oversight Desk',
+          'Editorial Demo Content (Sample — Not Live Verified News): Inter-Parliamentary Digital Policy Colloquium'
+        ]
+      },
+      {
+        id: 'gnd-04',
+        slug: 'municipal-participatory-budgeting-open-data-charters',
+        featured: false,
+        mostReadRank: null,
+        category: 'Politics',
+        region: 'Americas / Europe',
+        headline: 'Metropolitan Mayors Adopt Open Contracting Charters to Strengthen Municipal Infrastructure Oversight',
+        summary: 'City governments across Europe and the Americas publish machine-readable procurement ledgers allowing civic auditors and journalists to track public works milestones.',
+        author: 'Global News Desk — Sample Editorial Bureau (Washington)',
+        publishedDate: 'December 5, 2026',
+        publishedISO: '2026-12-05T16:40:00Z',
+        updatedDate: 'December 6, 2026, 2:10 PM PKT',
+        readTime: '4 min read',
+        image: 'https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=1000&q=80',
+        imageAlt: 'Policy analysts reviewing civic infrastructure plans around a conference table',
+        imageCaption: 'Open contracting portals publish tender specifications, bid evaluations, and project completion milestones.',
+        imageCredit: 'Credit: Global News Desk / Unsplash Archive',
+        body: [
+          'WASHINGTON — A network of thirty-five metropolitan governments has signed an updated Open Contracting Charter committing municipal procurement departments to publish end-to-end tender data in standardized open formats.',
+          'Under the charter, every phase of a public works project—from initial feasibility budget and competitive bid scoring to change orders and final inspection—is assigned a persistent public identifier.',
+          'Civic transparency researchers note that standardized disclosure deters bid rigging and encourages broader participation by small and mid-sized local contractors.',
+          'Municipal chief information officers also demonstrated accessible public dashboards enabling neighborhood residents to monitor transit, water, and school renovation timelines.'
+        ],
+        sources: [
+          'Editorial Demo Content (Sample — Not Live Verified News): Global News Desk Civic Governance Report',
+          'Editorial Demo Content (Sample — Not Live Verified News): Municipal Open Contracting Network Summary'
+        ]
+      },
+      {
+        id: 'gnd-05',
+        slug: 'central-banks-cross-border-settlement-interoperability',
+        featured: false,
+        mostReadRank: 3,
+        category: 'Economy',
+        region: 'London / Global',
+        headline: 'International Financial Institutions Examine Faster Cross-Border Payment Messaging Standards',
+        summary: 'Monetary authorities and clearing networks evaluate harmonized data standards to lower remittance fees and improve transparency in multi-currency trade settlements.',
+        author: 'Global News Desk — Sample Editorial Bureau (London)',
+        publishedDate: 'December 6, 2026',
+        publishedISO: '2026-12-06T14:10:00Z',
+        updatedDate: 'December 7, 2026, 10:00 AM PKT',
+        readTime: '6 min read',
+        image: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1000&q=80',
+        imageAlt: 'Glass skyscrapers in an international financial district reflecting daylight',
+        imageCaption: 'Financial clearing centers are upgrading messaging protocols to support faster international settlements.',
+        imageCredit: 'Credit: Global News Desk / Unsplash Archive',
+        body: [
+          'LONDON — Central bank payment specialists and commercial clearing houses are accelerating technical trials aimed at making cross-border remittances and corporate trade payments faster, more transparent, and less costly.',
+          'At the center of the initiative is the widespread adoption of structured financial messaging standards, which allow richer remittance metadata to travel intact across intermediary institutions and reduce manual compliance exceptions.',
+          'Economists note that small and medium-sized exporters stand to benefit significantly when settlement times shrink from several business days to near-real-time windows, freeing up working capital.',
+          'Regulatory working groups emphasized that strong anti-money-laundering screening and operational resilience benchmarks remain mandatory prerequisites before linking domestic instant-payment systems across borders.'
+        ],
+        sources: [
+          'Editorial Demo Content (Sample — Not Live Verified News): Global News Desk Financial Markets Desk',
+          'Editorial Demo Content (Sample — Not Live Verified News): Cross-Border Payment Interoperability Note'
+        ]
+      },
+      {
+        id: 'gnd-06',
+        slug: 'global-manufacturing-regional-buffer-inventories',
+        featured: false,
+        mostReadRank: null,
+        category: 'Economy',
+        region: 'Frankfurt / Global',
+        headline: 'Global Industrial Supply Chains Shift Toward Regionalized Buffer Inventories and Predictive Maintenance',
+        summary: 'Manufacturers across Europe, Asia, and North America pair dual-sourcing strategies with sensor-driven factory maintenance to curb unplanned downtime.',
+        author: 'Global News Desk — Sample Editorial Bureau (Frankfurt)',
+        publishedDate: 'December 4, 2026',
+        publishedISO: '2026-12-04T09:50:00Z',
+        updatedDate: 'December 4, 2026, 7:30 PM PKT',
+        readTime: '6 min read',
+        image: 'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1000&q=80',
+        imageAlt: 'Industrial engineer inspecting automated manufacturing equipment in a modern factory',
+        imageCaption: 'Manufacturers are balancing lean inventory targets with regional supplier redundancy.',
+        imageCredit: 'Credit: Global News Desk / Unsplash Archive',
+        body: [
+          'FRANKFURT — Corporate procurement officers across major industrial economies are refining supply-chain strategies, moving away from purely single-source just-in-time models toward regionalized supplier networks backed by targeted safety stocks.',
+          'Surveys of operations executives indicate that firms are selectively holding buffer inventories for critical semiconductors, specialty alloys, and precision bearings while keeping finished-goods inventories lean.',
+          'At the plant level, wider deployment of vibration and thermal sensors on CNC machinery and assembly lines is enabling maintenance teams to replace worn components during scheduled pauses rather than suffering costly emergency stoppages.',
+          'Trade economists observe that this regional-for-regional manufacturing footprint is driving steady demand for industrial warehousing and technical workforce training across mid-sized manufacturing cities.'
+        ],
+        sources: [
+          'Editorial Demo Content (Sample — Not Live Verified News): Global News Desk Industrial Economy Desk',
+          'Editorial Demo Content (Sample — Not Live Verified News): International Operations & Supply Chain Outlook'
+        ]
+      },
+      {
+        id: 'gnd-07',
+        slug: 'asean-semiconductor-packaging-supply-resilience',
+        featured: false,
+        mostReadRank: 4,
+        category: 'Asia-Pacific',
+        region: 'Singapore / ASEAN',
+        headline: 'Southeast Asian Industrial Hubs Invest in Advanced Semiconductor Packaging and Technical Training',
+        summary: 'Manufacturing zones across Malaysia, Vietnam, and Singapore expand testing and assembly capacity alongside vocational engineering partnerships to strengthen regional electronics supply chains.',
+        author: 'Global News Desk — Sample Editorial Bureau (Singapore)',
+        publishedDate: 'December 7, 2026',
+        publishedISO: '2026-12-07T09:45:00Z',
+        updatedDate: 'December 7, 2026, 4:00 PM PKT',
+        readTime: '6 min read',
+        image: 'https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1000&q=80',
+        imageAlt: 'Close-up of intricate microchip circuitry and electronic hardware components',
+        imageCaption: 'Precision assembly and testing facilities form a vital link in Asia-Pacific electronics manufacturing.',
+        imageCredit: 'Credit: Global News Desk / Unsplash Archive',
+        body: [
+          'SINGAPORE — Industrial development agencies across Southeast Asia are channeling fresh infrastructure investment into back-end semiconductor assembly, testing, and advanced packaging facilities as global electronics firms diversify production footprints.',
+          'Speaking at a regional supply-chain forum in Singapore, industrial park directors emphasized that modern chip packaging now requires cleanroom standards, precision automation, and specialized materials engineering comparable to front-end fabrication.',
+          'To address skilled-labor bottlenecks, technical universities in Penang, Ho Chi Minh City, and Singapore have launched joint curriculum tracks focused on metrology, thermal management, and automated optical inspection.',
+          'Trade economists observe that closer customs facilitation among ASEAN economies is helping component suppliers move wafers and finished modules efficiently across regional ports and air-cargo hubs.'
+        ],
+        sources: [
+          'Editorial Demo Content (Sample — Not Live Verified News): Global News Desk Singapore Bureau',
+          'Editorial Demo Content (Sample — Not Live Verified News): Asia-Pacific Electronics Supply Chain Roundtable'
+        ]
+      },
+      {
+        id: 'gnd-08',
+        slug: 'caspian-trans-eurasian-rail-ferry-integration',
+        featured: false,
+        mostReadRank: null,
+        category: 'Asia-Pacific',
+        region: 'Central Asia',
+        headline: 'Caspian Sea Ports Upgrade Rail-Ferry Terminals to Streamline Eurasian Overland Freight Transit',
+        summary: 'Port authorities in Kazakhstan and Azerbaijan synchronize vessel schedules and electronic customs manifests to shorten transit times along overland multimodal corridors.',
+        author: 'Global News Desk — Sample Editorial Bureau (Almaty)',
+        publishedDate: 'December 5, 2026',
+        publishedISO: '2026-12-05T11:25:00Z',
+        updatedDate: 'December 5, 2026, 8:40 PM PKT',
+        readTime: '5 min read',
+        image: 'https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?auto=format&fit=crop&w=1000&q=80',
+        imageAlt: 'Cargo vessel docked alongside container cranes at a commercial port terminal',
+        imageCaption: 'Synchronized rail-to-ferry scheduling reduces dwell times at Caspian Sea transshipment ports.',
+        imageCredit: 'Credit: Global News Desk / Unsplash Archive',
+        body: [
+          'ALMATY — Port operators and state railway companies along the Trans-Caspian International Transport Route have introduced unified timetable coordination and shared container-tracking software to improve overland freight reliability.',
+          'Shippers moving containerized electronics, agricultural goods, and industrial machinery between East Asia and Europe have increasingly looked to multimodal corridors to diversify logistics routing.',
+          'Infrastructure upgrades at Caspian ferry terminals include deeper berths, expanded container stacking yards, and automated optical gate readers that verify seal integrity prior to vessel boarding.',
+          'Logistics consultants note that consistent cross-border tariff structures and predictable ferry turnaround times remain key priorities for attracting long-term freight contracts.'
+        ],
+        sources: [
+          'Editorial Demo Content (Sample — Not Live Verified News): Global News Desk Eurasia Trade Desk',
+          'Editorial Demo Content (Sample — Not Live Verified News): Trans-Caspian Multimodal Logistics Briefing'
+        ]
+      },
+      {
+        id: 'gnd-09',
+        slug: 'eastern-mediterranean-desalination-grid-pact',
+        featured: false,
+        mostReadRank: 5,
+        category: 'Middle East',
+        region: 'Amman / Gulf',
+        headline: 'Regional Water Authorities Expand Solar-Powered Desalination and Cross-Border Grid Cooperation',
+        summary: 'Infrastructure planners across the Eastern Mediterranean and Gulf states pair utility-scale solar arrays with reverse-osmosis desalination plants to lower freshwater production costs.',
+        author: 'Global News Desk — Sample Editorial Bureau (Amman)',
+        publishedDate: 'December 7, 2026',
+        publishedISO: '2026-12-07T12:30:00Z',
+        updatedDate: 'December 7, 2026, 6:45 PM PKT',
+        readTime: '5 min read',
+        image: 'https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1000&q=80',
+        imageAlt: 'Expansive array of solar photovoltaic panels under a clear desert sky',
+        imageCaption: 'Utility-scale solar installations increasingly supply dedicated power to coastal water treatment facilities.',
+        imageCredit: 'Credit: Global News Desk / Unsplash Archive',
+        body: [
+          'AMMAN — Municipal water engineers and energy planners across the Middle East are accelerating efforts to decouple freshwater desalination from fossil-fuel generation by linking coastal treatment facilities directly to regional solar corridors.',
+          'In joint technical workshops held this week, infrastructure agencies highlighted modular reverse-osmosis designs capable of ramping output dynamically in response to daytime solar generation peaks, reducing reliance on costly battery storage.',
+          'Water resource analysts emphasize that pairing high-efficiency membranes with brine-minimization practices is central to protecting coastal marine ecosystems as municipal demand grows in rapidly urbanizing centers.',
+          'Regional development banks have indicated continued technical assistance for cross-border transmission interconnectors that allow surplus renewable electricity to balance water-pumping stations across neighboring grids.'
+        ],
+        sources: [
+          'Editorial Demo Content (Sample — Not Live Verified News): Global News Desk Middle East Infrastructure Desk',
+          'Editorial Demo Content (Sample — Not Live Verified News): Regional Water & Energy Interconnector Forum'
+        ]
+      },
+      {
+        id: 'gnd-10',
+        slug: 'gulf-aviation-sustainable-fuel-blending-hubs',
+        featured: false,
+        mostReadRank: null,
+        category: 'Middle East',
+        region: 'Doha / Gulf',
+        headline: 'Middle Eastern Aviation Hubs Pilot Waste-to-Jet Sustainable Fuel Blending and Airport Electrification',
+        summary: 'Major international transit airports expand ground-support electrification and certified sustainable aviation fuel supply chains to lower terminal and flight emissions.',
+        author: 'Global News Desk — Sample Editorial Bureau (Doha)',
+        publishedDate: 'December 4, 2026',
+        publishedISO: '2026-12-04T13:15:00Z',
+        updatedDate: 'December 5, 2026, 11:05 AM PKT',
+        readTime: '4 min read',
+        image: 'https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=1000&q=80',
+        imageAlt: 'Commercial passenger jet aircraft wing above clouds at sunrise',
+        imageCaption: 'International aviation hubs are testing certified sustainable fuel blending and electric ground fleets.',
+        imageCredit: 'Credit: Global News Desk / Unsplash Archive',
+        body: [
+          'DOHA — Aviation authorities and energy producers across the Gulf are scaling pilot facilities capable of blending certified sustainable aviation fuel (SAF) derived from used cooking oils and municipal waste feedstocks into existing airport hydrant systems.',
+          'Because certified SAF is chemically compatible with current jet engines and fueling infrastructure, carriers can adopt blended fuel drops without aircraft modifications while meeting international sustainability accounting standards.',
+          'Alongside fuel initiatives, major hub terminals are transitioning baggage tractors, pushback tugs, and apron buses to electric drivetrains supported by solar-covered terminal parking canopies.',
+          'Aviation analysts note that transparent book-and-claim chain-of-custody registries will be critical as global carriers expand voluntary and mandated sustainable fuel uptake.'
+        ],
+        sources: [
+          'Editorial Demo Content (Sample — Not Live Verified News): Global News Desk Aviation & Energy Desk',
+          'Editorial Demo Content (Sample — Not Live Verified News): Sustainable Aviation Hub Forum Notes'
+        ]
+      },
+      {
+        id: 'gnd-11',
+        slug: 'european-rail-freight-corridor-modernization',
+        featured: false,
+        mostReadRank: null,
+        category: 'Europe',
+        region: 'Brussels / EU',
+        headline: 'European Transport Ministries Coordinate Cross-Border Rail Signaling Upgrades to Ease Highway Congestion',
+        summary: 'New interoperability milestones along north-south European rail freight corridors aim to cut border locomotive swap delays and shift heavy industrial cargo onto electrified tracks.',
+        author: 'Global News Desk — Sample Editorial Bureau (Brussels)',
+        publishedDate: 'December 7, 2026',
+        publishedISO: '2026-12-07T11:00:00Z',
+        updatedDate: 'December 7, 2026, 5:20 PM PKT',
+        readTime: '5 min read',
+        image: 'https://images.unsplash.com/photo-1474487548417-781cb71495f3?auto=format&fit=crop&w=1000&q=80',
+        imageAlt: 'Modern electric train traveling along a European rail corridor at dusk',
+        imageCaption: 'Standardized digital signaling systems are designed to allow seamless cross-border rail operations.',
+        imageCredit: 'Credit: Global News Desk / Unsplash Archive',
+        body: [
+          'BRUSSELS — Transport officials from central and western European member states have published an updated deployment schedule for harmonized digital rail signaling along primary Alpine and Rhine-Danube freight arteries.',
+          'Historically, differing national voltage standards and legacy signaling equipment required freight trains to pause at border stations for locomotive and crew changes, adding hours to cross-continental transit schedules.',
+          'Under the coordinated rollout, multi-system electric locomotives equipped with unified onboard control computers will be able to traverse multiple jurisdictions without stopping, improving schedule predictability for manufacturers and retailers.',
+          'Logistics associations welcomed the timetable while noting that synchronized track-maintenance windows will be essential to prevent bottlenecks during bridge and tunnel upgrades.'
+        ],
+        sources: [
+          'Editorial Demo Content (Sample — Not Live Verified News): Global News Desk Brussels Bureau',
+          'Editorial Demo Content (Sample — Not Live Verified News): Trans-European Rail Interoperability Briefing'
+        ]
+      },
+      {
+        id: 'gnd-12',
+        slug: 'nordic-baltic-district-heating-industrial-heat-recovery',
+        featured: false,
+        mostReadRank: null,
+        category: 'Europe',
+        region: 'Stockholm / Northern Europe',
+        headline: 'Northern European Municipalities Capture Data-Center and Industrial Waste Heat for District Grids',
+        summary: 'Municipal energy utilities across Sweden, Finland, and Denmark connect large-scale heat pumps to server campuses and food-processing plants to warm residential neighborhoods.',
+        author: 'Global News Desk — Sample Editorial Bureau (Stockholm)',
+        publishedDate: 'December 5, 2026',
+        publishedISO: '2026-12-05T14:20:00Z',
+        updatedDate: 'December 6, 2026, 9:50 AM PKT',
+        readTime: '5 min read',
+        image: 'https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1000&q=80',
+        imageAlt: 'Nordic urban waterfront architecture illuminated during winter twilight',
+        imageCaption: 'Closed-loop district heating networks distribute recovered thermal energy to urban apartment blocks.',
+        imageCredit: 'Credit: Global News Desk / Unsplash Archive',
+        body: [
+          'STOCKHOLM — Municipal district-heating utilities across Northern Europe are expanding thermal recovery agreements with cloud data centers, hydrogen electrolyzers, and industrial facilities to supply low-carbon winter heating to urban residents.',
+          'Using high-efficiency industrial heat pumps, utilities upgrade low-grade cooling water from server halls to temperatures suitable for insulated underground hot-water distribution pipes.',
+          'Energy planners point out that waste-heat integration reduces biomass combustion during peak winter cold snaps while providing data-center operators with closed-loop cooling.',
+          'Standardized heat-purchase contracts are now being shared with central European cities looking to modernize legacy municipal heating networks.'
+        ],
+        sources: [
+          'Editorial Demo Content (Sample — Not Live Verified News): Global News Desk Nordic Energy Desk',
+          'Editorial Demo Content (Sample — Not Live Verified News): Urban District Thermal Recovery Review'
+        ]
+      },
+      {
+        id: 'gnd-13',
+        slug: 'east-africa-standard-gauge-cold-chain-hubs',
+        featured: false,
+        mostReadRank: null,
+        category: 'Africa',
+        region: 'Nairobi / East Africa',
+        headline: 'East African Inland Dry Ports Expand Cold-Chain Logistics to Boost Agricultural Export Reliability',
+        summary: 'New refrigerated rail-to-road transfer terminals in Nairobi and Naivasha help horticultural growers reduce post-harvest spoilage and connect directly to Indian Ocean container ports.',
+        author: 'Global News Desk — Sample Editorial Bureau (Nairobi)',
+        publishedDate: 'December 6, 2026',
+        publishedISO: '2026-12-06T16:00:00Z',
+        updatedDate: 'December 7, 2026, 11:30 AM PKT',
+        readTime: '5 min read',
+        image: 'https://images.unsplash.com/photo-1578575437130-527eed3abbec?auto=format&fit=crop&w=1000&q=80',
+        imageAlt: 'Container terminal cranes loading cargo at an East African coastal port',
+        imageCaption: 'Inland intermodal terminals streamline customs clearance and refrigerated container handling.',
+        imageCredit: 'Credit: Global News Desk / Unsplash Archive',
+        body: [
+          'NAIROBI — Freight operators and agricultural export associations in East Africa are expanding temperature-controlled storage and customs-clearance facilities at inland dry ports linked to major rail corridors.',
+          'For growers of fresh produce, flowers, and specialty coffee, seamless cold-chain continuity between highland farms and coastal container vessels is essential for maintaining shelf life and meeting international phytosanitary standards.',
+          'By enabling pre-clearance and refrigerated container plugging at inland hubs, exporters can bypass port-gate congestion and schedule arrivals closer to vessel loading windows.',
+          'Regional trade facilitators added that digitized single-window customs portals are simultaneously shortening transit documentation checks for landlocked neighboring economies.'
+        ],
+        sources: [
+          'Editorial Demo Content (Sample — Not Live Verified News): Global News Desk Nairobi Bureau',
+          'Editorial Demo Content (Sample — Not Live Verified News): East African Cold-Chain Logistics Forum'
+        ]
+      },
+      {
+        id: 'gnd-14',
+        slug: 'west-africa-digital-public-infrastructure-summit',
+        featured: false,
+        mostReadRank: null,
+        category: 'Africa',
+        region: 'Accra / West Africa',
+        headline: 'West African Digital Ministries Share Open-Source Standards for Interoperable Civil & Business Registries',
+        summary: 'Policymakers meeting in Accra emphasize data-privacy safeguards, offline-capable verification, and modular digital public goods to support cross-border small business registration.',
+        author: 'Global News Desk — Sample Editorial Bureau (Accra)',
+        publishedDate: 'December 4, 2026',
+        publishedISO: '2026-12-04T16:50:00Z',
+        updatedDate: 'December 5, 2026, 3:10 PM PKT',
+        readTime: '5 min read',
+        image: 'https://images.unsplash.com/photo-1573164713988-8665fc963095?auto=format&fit=crop&w=1000&q=80',
+        imageAlt: 'Software engineers and policy planners collaborating over laptops in a modern workspace',
+        imageCaption: 'Regional technology teams are collaborating on modular, privacy-first digital public infrastructure.',
+        imageCredit: 'Credit: Global News Desk / Unsplash Archive',
+        body: [
+          'ACCRA — Telecommunications regulators and digital transformation agencies from across West Africa convened in Accra to exchange technical architectures for interoperable digital identity and business licensing platforms.',
+          'Delegates highlighted how modular, open-source software components allow governments to avoid vendor lock-in while tailoring citizen service portals to local languages and low-bandwidth mobile environments.',
+          'Civil-society technologists participating in the forum underscored the importance of strong data-minimization rules, independent oversight boards, and accessible in-person service counters for rural residents.',
+          'Regional chamber of commerce representatives noted that mutual recognition of digital business credentials can simplify cross-border trade for entrepreneurs operating within West African economic communities.'
+        ],
+        sources: [
+          'Editorial Demo Content (Sample — Not Live Verified News): Global News Desk West Africa Desk',
+          'Editorial Demo Content (Sample — Not Live Verified News): Regional Digital Public Goods Summary'
+        ]
+      },
+      {
+        id: 'gnd-15',
+        slug: 'north-sea-offshore-grid-interconnectors-climate',
+        featured: false,
+        mostReadRank: null,
+        category: 'Climate',
+        region: 'Copenhagen / North Sea',
+        headline: 'Coastal Grid Operators Plan Meshed High-Voltage Subsea Cables to Balance Offshore Wind Generation',
+        summary: 'Transmission engineers design multi-terminal subsea links that route surplus offshore wind power between neighboring national grids during shifting weather patterns.',
+        author: 'Global News Desk — Sample Editorial Bureau (Copenhagen)',
+        publishedDate: 'December 6, 2026',
+        publishedISO: '2026-12-06T11:30:00Z',
+        updatedDate: 'December 6, 2026, 9:45 PM PKT',
+        readTime: '5 min read',
+        image: 'https://images.unsplash.com/photo-1532601224476-15c79f2f7a51?auto=format&fit=crop&w=1000&q=80',
+        imageAlt: 'Offshore wind turbines standing in calm coastal waters under a bright sky',
+        imageCaption: 'Subsea high-voltage cables connect offshore wind farms directly to multiple regional power markets.',
+        imageCredit: 'Credit: Global News Desk / Unsplash Archive',
+        body: [
+          'COPENHAGEN — Transmission system operators bordering northern European seas are advancing engineering blueprints for multi-terminal high-voltage direct current (HVDC) interconnectors capable of linking offshore wind arrays to multiple national power grids simultaneously.',
+          'Unlike traditional point-to-point cables that deliver electricity to a single shore landing, meshed offshore hubs enable operators to dispatch clean power toward whichever regional market faces peak demand or low wind conditions.',
+          'Grid stability researchers point out that geographic diversity across wide marine basins smooths aggregate wind variability, reducing curtailment and lowering reliance on peaking reserve plants.',
+          'Marine spatial planners are working alongside environmental agencies to ensure subsea cable routes avoid sensitive benthic habitats and minimize disruption to commercial fishing grounds.'
+        ],
+        sources: [
+          'Editorial Demo Content (Sample — Not Live Verified News): Global News Desk Climate & Energy Desk',
+          'Editorial Demo Content (Sample — Not Live Verified News): Offshore Transmission Engineering Briefing'
+        ]
+      },
+      {
+        id: 'gnd-16',
+        slug: 'arctic-scientific-weather-buoy-network',
+        featured: false,
+        mostReadRank: null,
+        category: 'Climate',
+        region: 'Oslo / Polar',
+        headline: 'Polar Meteorological Agencies Deploy Autonomous Ocean Buoys to Improve Winter Storm Forecasting',
+        summary: 'Drifting ice-hardened sensor platforms transmit real-time barometric pressure and sea-surface temperature observations to global weather prediction centers.',
+        author: 'Global News Desk — Sample Editorial Bureau (Oslo)',
+        publishedDate: 'December 5, 2026',
+        publishedISO: '2026-12-05T17:40:00Z',
+        updatedDate: 'December 6, 2026, 2:00 PM PKT',
+        readTime: '4 min read',
+        image: 'https://images.unsplash.com/photo-1517783999520-f068d7431a60?auto=format&fit=crop&w=1000&q=80',
+        imageAlt: 'Arctic sea ice floes and cold ocean waters under twilight skies',
+        imageCaption: 'High-latitude atmospheric observations help refine mid-latitude winter weather models.',
+        imageCredit: 'Credit: Global News Desk / Unsplash Archive',
+        body: [
+          'OSLO — An international partnership of polar meteorological institutes has deployed a new cluster of autonomous drifting buoys across high-latitude ocean basins to close critical observational gaps during the winter season.',
+          'Atmospheric scientists note that sparse surface pressure readings in polar regions have historically introduced uncertainty into medium-range weather forecasts across North America, Europe, and northern Asia.',
+          'Powered by long-life lithium cells and low-temperature solar trickle chargers, the compact buoys relay hourly atmospheric pressure, air temperature, and upper-ocean salinity metrics via polar-orbiting satellites.',
+          'All telemetry is ingested openly into global numerical weather prediction models, supporting safer maritime navigation and more accurate severe-weather advisories.'
+        ],
+        sources: [
+          'Editorial Demo Content (Sample — Not Live Verified News): Global News Desk Polar Science Desk',
+          'Editorial Demo Content (Sample — Not Live Verified News): International Polar Buoy Observation Note'
+        ]
+      }
+    ];
+
+    /**
+     * Application State & Runtime Console Error Tracker
+     */
+    const runtimeConsoleErrors = [];
+    window.addEventListener('error', (e) => {
+      runtimeConsoleErrors.push(e && e.message ? e.message : 'Unknown window error');
+    });
+    window.addEventListener('unhandledrejection', (e) => {
+      runtimeConsoleErrors.push(e && e.reason ? String(e.reason) : 'Unhandled promise rejection');
+    });
+
+    const appState = {
+      activeRoute: '/',
+      activeArticleSlug: null,
+      selectedCategory: 'All',
+      searchQuery: '',
+      itemsPerPage: 6,
+      currentPage: 1,
+      tickerIndex: 0,
+      tickerPaused: false,
+      articles: [...EDITORIAL_DEMO_ARTICLES]
+    };
+
+    /**
+     * Image Fallback Handler (Prevents empty boxes or broken image icons)
+     */
+    function handleImageFallback(imgEl, label) {
+      imgEl.onerror = null;
+      const safeLabel = encodeURIComponent(label || 'Global News Desk');
+      imgEl.src = `https://placehold.co/1200x675/0F172A/F8FAFC?text=${safeLabel}`;
+    }
+
+    function escapeHtml(str) {
+      if (!str) return '';
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#039;');
+    }
+
+    /**
+     * Virtual Route Resolver (Handles both pathname and #/route hash fallback seamlessly)
+     */
+    function normalizeRoutePath(rawPath) {
+      if (!rawPath) return '/';
+      let cleaned = String(rawPath).trim();
+      if (cleaned.startsWith('#')) {
+        cleaned = cleaned.slice(1);
+      }
+      if (!cleaned.startsWith('/')) {
+        cleaned = '/' + cleaned;
+      }
+      if (cleaned.length > 1 && cleaned.endsWith('/')) {
+        cleaned = cleaned.slice(0, -1);
+      }
+      return cleaned || '/';
+    }
+
+    function resolveVirtualRoute(rawInput) {
+      const path = normalizeRoutePath(rawInput);
+      if (path.startsWith('/article/')) {
+        const slug = decodeURIComponent(path.replace('/article/', '').trim());
+        const article = appState.articles.find((a) => a.slug === slug);
+        if (article) {
+          return { kind: 'article', path, slug, article };
+        }
+      }
+      if (ROUTES[path]) {
+        return { kind: 'named', path, config: ROUTES[path] };
+      }
+      return { kind: 'named', path: '/', config: ROUTES['/'] };
+    }
+
+    function getInitialRouteFromLocation() {
+      const hash = window.location.hash;
+      if (hash && hash.startsWith('#/')) {
+        return normalizeRoutePath(hash);
+      }
+      const pathname = window.location.pathname;
+      if (pathname && pathname !== '/' && !pathname.endsWith('.html')) {
+        return normalizeRoutePath(pathname);
+      }
+      return '/';
+    }
+
+    function navigateToRoute(targetPath, event, pushHistory = true) {
+      if (event) event.preventDefault();
+
+      const resolved = resolveVirtualRoute(targetPath);
+
+      // Close mobile drawer if open
+      const mobileDrawer = document.getElementById('mobile-drawer');
+      const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+      if (mobileDrawer && !mobileDrawer.classList.contains('hidden')) {
+        mobileDrawer.classList.add('hidden');
+        if (mobileMenuBtn) mobileMenuBtn.setAttribute('aria-expanded', 'false');
+      }
+
+      if (resolved.kind === 'article') {
+        openArticleDetail(resolved.slug, false);
+      } else {
+        appState.activeRoute = resolved.path;
+        appState.activeArticleSlug = null;
+
+        const cfg = resolved.config;
+        if (cfg.view === 'contact') {
+          showOnlyView('contact-view');
+          updateSeoMetadata(cfg.title, 'Contact Global News Desk at huzaimak545@gmail.com or via our validated contact form.', `${PRODUCTION_SITE_URL}/contact`, 'website');
+        } else if (cfg.view === 'privacy') {
+          showOnlyView('privacy-view');
+          updateSeoMetadata(cfg.title, 'Global News Desk Privacy Policy, Brevo newsletter data handling, and unsubscribe instructions.', `${PRODUCTION_SITE_URL}/privacy`, 'website');
+        } else {
+          appState.selectedCategory = cfg.category || 'All';
+          appState.currentPage = 1;
+          showOnlyView('feed-directory-view');
+
+          document.getElementById('section-breadcrumb-label').textContent = cfg.breadcrumb;
+          document.getElementById('section-page-heading').textContent = cfg.heading;
+          document.getElementById('section-page-intro').textContent = cfg.intro;
+
+          renderCategoryPills();
+          renderArticlesFeed();
+          updateSeoMetadata(cfg.title, cfg.intro, `${PRODUCTION_SITE_URL}${resolved.path === '/' ? '' : resolved.path}`, 'website');
+        }
+      }
+
+      renderNavLinks();
+
+      if (pushHistory) {
+        const hashTarget = `#${resolved.path}`;
+        try {
+          if (window.location.protocol !== 'about:' && window.location.origin !== 'null') {
+            history.pushState({ route: resolved.path }, '', resolved.path);
+          } else {
+            window.location.hash = hashTarget;
+          }
+        } catch (err) {
+          window.location.hash = hashTarget;
+        }
+      }
+
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function showOnlyView(viewId) {
+      ['feed-directory-view', 'article-detail-view', 'contact-view', 'privacy-view'].forEach((id) => {
+        const el = document.getElementById(id);
+        if (!el) return;
+        if (id === viewId) {
+          el.classList.remove('hidden');
+        } else {
+          el.classList.add('hidden');
+        }
+      });
+    }
+
+    /**
+     * Render Desktop & Mobile Navigation Links
+     */
+    function renderNavLinks() {
+      const desktopList = document.getElementById('desktop-nav-list');
+      const mobileGrid = document.getElementById('mobile-nav-grid');
+
+      const primaryNavItems = [
+        { path: '/', label: 'Home' },
+        { path: '/world', label: 'World' },
+        { path: '/politics', label: 'Politics' },
+        { path: '/economy', label: 'Economy' },
+        { path: '/asia-pacific', label: 'Asia-Pacific' },
+        { path: '/middle-east', label: 'Middle East' },
+        { path: '/europe', label: 'Europe' },
+        { path: '/africa', label: 'Africa' },
+        { path: '/climate', label: 'Climate' }
+      ];
+
+      if (desktopList) {
+        desktopList.innerHTML = primaryNavItems
+          .map((item) => {
+            const isActive = appState.activeRoute === item.path && !appState.activeArticleSlug;
+            const classes = isActive
+              ? 'bg-desk-navy dark:bg-desk-crimson text-white shadow-2xs'
+              : 'text-slate-600 dark:text-slate-300 hover:text-desk-navy dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800';
+            return `
+              <li>
+                <a
+                  href="#${item.path}"
+                  onclick="navigateToRoute('${item.path}', event)"
+                  ${isActive ? 'aria-current="page"' : ''}
+                  class="px-3 py-1.5 rounded-lg transition-colors whitespace-nowrap inline-block ${classes}"
+                >
+                  ${escapeHtml(item.label)}
+                </a>
+              </li>
+            `;
+          })
+          .join('');
+      }
+
+      if (mobileGrid) {
+        const mobileItems = [...primaryNavItems, { path: '/contact', label: 'Contact' }, { path: '/privacy', label: 'Privacy Policy' }];
+        mobileGrid.innerHTML = mobileItems
+          .map((item) => {
+            const isActive = appState.activeRoute === item.path && !appState.activeArticleSlug;
+            const classes = isActive
+              ? 'bg-desk-navy dark:bg-desk-crimson text-white'
+              : 'text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800';
+            return `
+              <a
+                href="#${item.path}"
+                onclick="navigateToRoute('${item.path}', event)"
+                class="px-3 py-2 rounded-xl transition-colors ${classes}"
+              >
+                ${escapeHtml(item.label)}
+              </a>
+            `;
+          })
+          .join('');
+      }
+    }
+
+    /**
+     * Render Sample Wire Ticker
+     */
+    function renderTicker() {
+      const container = document.getElementById('ticker-content');
+      if (!container || appState.articles.length === 0) return;
+      const item = appState.articles[appState.tickerIndex % appState.articles.length];
+      container.innerHTML = `
+        <span class="font-bold text-red-100">[Editorial Demo Content • ${escapeHtml(item.category)}]</span>
+        <button type="button" onclick="navigateToRoute('/article/${escapeHtml(item.slug)}')" class="hover:underline font-semibold text-left ml-1 cursor-pointer">
+          ${escapeHtml(item.headline)}
+        </button>
+      `;
+    }
+
+    function stepTicker(delta) {
+      appState.tickerIndex = (appState.tickerIndex + delta + appState.articles.length) % appState.articles.length;
+      renderTicker();
+    }
+
+    function toggleTickerPause() {
+      appState.tickerPaused = !appState.tickerPaused;
+      const btn = document.getElementById('ticker-pause-btn');
+      if (btn) btn.textContent = appState.tickerPaused ? 'Resume' : 'Pause';
+    }
+
+    /**
+     * Filter Logic (Guarantees empty search + "All" always returns all 16 stories)
+     */
+    function getFilteredArticles() {
+      const normalizedQuery = String(appState.searchQuery || '').trim().toLowerCase();
+      const activeCat = appState.selectedCategory || 'All';
+
+      if (normalizedQuery === '' && activeCat === 'All') {
+        return [...appState.articles];
+      }
+
+      return appState.articles.filter((article) => {
+        const categoryMatch = activeCat === 'All' || article.category === activeCat;
+        if (!categoryMatch) return false;
+        if (normalizedQuery === '') return true;
+
+        return (
+          article.headline.toLowerCase().includes(normalizedQuery) ||
+          article.summary.toLowerCase().includes(normalizedQuery) ||
+          article.category.toLowerCase().includes(normalizedQuery) ||
+          article.region.toLowerCase().includes(normalizedQuery)
+        );
+      });
+    }
+
+    /**
+     * Render Category Filter Pills
+     */
+    function renderCategoryPills() {
+      const bar = document.getElementById('category-filter-bar');
+      if (!bar) return;
+
+      bar.innerHTML = CATEGORY_LIST.map((cat) => {
+        const isActive = appState.selectedCategory === cat;
+        const count =
+          cat === 'All'
+            ? appState.articles.length
+            : appState.articles.filter((a) => a.category === cat).length;
+
+        const classes = isActive
+          ? 'bg-desk-navy dark:bg-desk-crimson text-white border-desk-navy dark:border-desk-crimson shadow-2xs'
+          : 'bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-200 border-slate-300 dark:border-slate-700 hover:border-desk-navy dark:hover:border-white';
+
+        return `
+          <button
+            type="button"
+            role="tab"
+            aria-selected="${isActive}"
+            onclick="selectCategoryFilter('${escapeHtml(cat)}')"
+            class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full border text-xs sm:text-sm font-semibold whitespace-nowrap transition-all cursor-pointer ${classes}"
+          >
+            <span>${escapeHtml(cat)}</span>
+            <span class="text-[11px] px-1.5 rounded-full ${isActive ? 'bg-white/20 text-white' : 'bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300'}">
+              ${count}
+            </span>
+          </button>
+        `;
+      }).join('');
+    }
+
+    /**
+     * Render Featured Hero Card
+     */
+    function renderFeaturedHero() {
+      const card = document.getElementById('featured-hero-card');
+      if (!card) return;
+      const lead = appState.articles.find((a) => a.featured) || appState.articles[0];
+      if (!lead) return;
+
+      card.innerHTML = `
+        <div class="grid grid-cols-1 lg:grid-cols-12">
+          <div class="lg:col-span-7 relative bg-slate-900 min-h-[260px] sm:min-h-[360px] lg:min-h-[420px] overflow-hidden group cursor-pointer" onclick="navigateToRoute('/article/${escapeHtml(lead.slug)}')">
+            <img
+              src="${escapeHtml(lead.image)}"
+              alt="${escapeHtml(lead.imageAlt)}"
+              onerror="handleImageFallback(this, '${escapeHtml(lead.category)}')"
+              class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-500"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent"></div>
+            <div class="absolute top-4 left-4 flex flex-wrap items-center gap-2">
+              <span class="bg-desk-crimson text-white text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-md shadow">
+                Lead Dispatch • ${escapeHtml(lead.category)}
+              </span>
+              <span class="bg-slate-950/85 text-amber-300 border border-amber-400/30 text-[11px] font-semibold px-2.5 py-1 rounded-md">
+                Editorial Demo Content (Sample)
+              </span>
+            </div>
+            <p class="absolute bottom-3 left-4 right-4 text-[11px] text-slate-200">
+              ${escapeHtml(lead.imageCredit)}
+            </p>
+          </div>
+
+          <div class="lg:col-span-5 p-6 sm:p-8 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-desk-crimson mb-3">
+                <span>${escapeHtml(lead.region)}</span>
+                <span class="text-slate-300 dark:text-slate-600">•</span>
+                <span class="text-slate-500 dark:text-slate-400 font-semibold">${escapeHtml(lead.readTime)}</span>
+              </div>
+
+              <h2 id="featured-lead-title" class="font-display text-2xl sm:text-3xl font-extrabold text-desk-navy dark:text-white leading-snug hover:text-desk-crimson transition-colors cursor-pointer" onclick="navigateToRoute('/article/${escapeHtml(lead.slug)}')">
+                ${escapeHtml(lead.headline)}
+              </h2>
+
+              <p class="mt-4 text-slate-600 dark:text-slate-300 text-sm sm:text-base leading-relaxed">
+                ${escapeHtml(lead.summary)}
+              </p>
+            </div>
+
+            <div class="mt-6 pt-5 border-t border-slate-100 dark:border-slate-800">
+              <p class="text-xs font-semibold text-desk-navy dark:text-slate-200">${escapeHtml(lead.author)}</p>
+              <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">${escapeHtml(lead.publishedDate)}</p>
+
+              <div class="mt-4 flex flex-wrap items-center gap-3">
+                <button
+                  type="button"
+                  onclick="navigateToRoute('/article/${escapeHtml(lead.slug)}')"
+                  class="inline-flex items-center gap-2 bg-desk-navy hover:bg-desk-crimson dark:bg-desk-crimson dark:hover:bg-desk-crimsonHover text-white font-semibold text-sm px-5 py-3 rounded-xl transition-colors cursor-pointer"
+                >
+                  <span>Read Full Dispatch</span>
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    /**
+     * Render Latest Stories Grid, Empty State & Pagination
+     */
+    function renderArticlesFeed() {
+      const grid = document.getElementById('articles-grid');
+      const emptyState = document.getElementById('empty-results-state');
+      const paginationControls = document.getElementById('pagination-controls');
+      const paginationStatus = document.getElementById('pagination-status');
+      const numberedPagination = document.getElementById('numbered-pagination');
+      const loadMoreBtn = document.getElementById('load-more-btn');
+      const filterSummary = document.getElementById('active-filter-summary');
+      const inlineResetBtn = document.getElementById('inline-reset-btn');
+      const featuredHeroSection = document.getElementById('featured-hero-section');
+
+      const trimmedQuery = String(appState.searchQuery || '').trim();
+      const hasActiveFilter = trimmedQuery !== '' || appState.selectedCategory !== 'All';
+
+      if (inlineResetBtn) {
+        inlineResetBtn.classList.toggle('hidden', !hasActiveFilter);
+      }
+
+      if (featuredHeroSection) {
+        featuredHeroSection.classList.toggle('hidden', hasActiveFilter);
+      }
+
+      const filtered = getFilteredArticles();
+      const total = filtered.length;
+
+      if (trimmedQuery !== '' && appState.selectedCategory !== 'All') {
+        filterSummary.textContent = `Found ${total} ${total === 1 ? 'story' : 'stories'} in ${appState.selectedCategory} matching "${trimmedQuery}"`;
+      } else if (trimmedQuery !== '') {
+        filterSummary.textContent = `Found ${total} ${total === 1 ? 'story' : 'stories'} matching "${trimmedQuery}"`;
+      } else if (appState.selectedCategory !== 'All') {
+        filterSummary.textContent = `Showing ${total} ${total === 1 ? 'story' : 'stories'} in ${appState.selectedCategory}`;
+      } else {
+        filterSummary.textContent = `Showing all ${total} Editorial Demo stories`;
+      }
+
+      // Show empty state ONLY when an active search/filter genuinely returns 0 items
+      if (total === 0 && hasActiveFilter) {
+        grid.innerHTML = '';
+        emptyState.classList.remove('hidden');
+        paginationControls.classList.add('hidden');
+        return;
+      }
+
+      emptyState.classList.add('hidden');
+      paginationControls.classList.remove('hidden');
+
+      const totalPages = Math.max(1, Math.ceil(total / appState.itemsPerPage));
+      if (appState.currentPage > totalPages) appState.currentPage = totalPages;
+
+      const startIdx = (appState.currentPage - 1) * appState.itemsPerPage;
+      const endIdx = Math.min(startIdx + appState.itemsPerPage, total);
+      const visibleSlice = filtered.slice(startIdx, endIdx);
+
+      grid.innerHTML = visibleSlice
+        .map((article) => {
+          return `
+            <article
+              onclick="navigateToRoute('/article/${escapeHtml(article.slug)}')"
+              class="group bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 overflow-hidden shadow-2xs hover:shadow-md hover:border-slate-300 dark:hover:border-slate-700 transition-all flex flex-col cursor-pointer"
+            >
+              <div class="relative aspect-[16/10] bg-slate-100 dark:bg-slate-800 overflow-hidden">
+                <img
+                  src="${escapeHtml(article.image)}"
+                  alt="${escapeHtml(article.imageAlt)}"
+                  loading="lazy"
+                  onerror="handleImageFallback(this, '${escapeHtml(article.category)}')"
+                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                />
+                <span class="absolute top-3 left-3 bg-desk-navy/90 text-white text-[11px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-md">
+                  ${escapeHtml(article.category)}
+                </span>
+                <span class="absolute bottom-2.5 right-2.5 bg-slate-950/85 text-amber-300 text-[10px] font-semibold px-2 py-0.5 rounded">
+                  Editorial Demo Content (Sample)
+                </span>
+              </div>
+
+              <div class="p-5 flex-1 flex flex-col justify-between">
+                <div>
+                  <div class="flex items-center gap-2 text-xs text-slate-500 dark:text-slate-400 mb-2">
+                    <time datetime="${escapeHtml(article.publishedISO)}">${escapeHtml(article.publishedDate)}</time>
+                    <span>•</span>
+                    <span>${escapeHtml(article.readTime)}</span>
+                  </div>
+
+                  <h3 class="font-display text-lg sm:text-xl font-bold text-desk-navy dark:text-white leading-snug group-hover:text-desk-crimson transition-colors">
+                    <a href="#/article/${escapeHtml(article.slug)}" onclick="navigateToRoute('/article/${escapeHtml(article.slug)}', event)">
+                      ${escapeHtml(article.headline)}
+                    </a>
+                  </h3>
+
+                  <p class="mt-2.5 text-sm text-slate-600 dark:text-slate-300 leading-relaxed line-clamp-3">
+                    ${escapeHtml(article.summary)}
+                  </p>
+                </div>
+
+                <div class="mt-5 pt-4 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between gap-2">
+                  <span class="text-[11px] font-medium text-slate-500 dark:text-slate-400 truncate">
+                    ${escapeHtml(article.author)}
+                  </span>
+                  <span class="text-xs font-bold text-desk-crimson shrink-0">
+                    Read &rarr;
+                  </span>
+                </div>
+              </div>
+            </article>
+          `;
+        })
+        .join('');
+
+      paginationStatus.textContent = `Showing ${startIdx + 1}–${endIdx} of ${total} ${total === 1 ? 'story' : 'stories'}`;
+
+      if (endIdx < total) {
+        loadMoreBtn.classList.remove('hidden');
+      } else {
+        loadMoreBtn.classList.add('hidden');
+      }
+
+      if (totalPages > 1) {
+        let buttonsHtml = '';
+        for (let p = 1; p <= totalPages; p++) {
+          const isCurrent = p === appState.currentPage;
+          buttonsHtml += `
+            <button
+              type="button"
+              onclick="goToPage(${p})"
+              aria-label="Page ${p}"
+              ${isCurrent ? 'aria-current="page"' : ''}
+              class="w-9 h-9 rounded-lg text-xs font-bold transition-colors cursor-pointer ${
+                isCurrent
+                  ? 'bg-desk-navy dark:bg-desk-crimson text-white'
+                  : 'bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700 text-slate-700 dark:text-slate-200 hover:border-desk-navy'
+              }"
+            >
+              ${p}
+            </button>
+          `;
+        }
+        numberedPagination.innerHTML = buttonsHtml;
+      } else {
+        numberedPagination.innerHTML = '';
+      }
+    }
+
+    /**
+     * Render Sidebar Trending & Most Read Lists
+     */
+    function renderSidebarLists() {
+      const trendingList = document.getElementById('trending-list');
+      const mostReadList = document.getElementById('most-read-list');
+
+      if (trendingList) {
+        const trendingSlice = appState.articles.slice(0, 4);
+        trendingList.innerHTML = trendingSlice
+          .map(
+            (item) => `
+            <li class="pt-3 first:pt-0">
+              <button
+                type="button"
+                onclick="navigateToRoute('/article/${escapeHtml(item.slug)}')"
+                class="text-left group block w-full cursor-pointer"
+              >
+                <span class="text-[11px] font-bold uppercase tracking-wider text-desk-crimson">
+                  ${escapeHtml(item.category)} • Sample
+                </span>
+                <h4 class="text-sm font-semibold text-desk-navy dark:text-white group-hover:text-desk-crimson transition-colors leading-snug mt-0.5">
+                  ${escapeHtml(item.headline)}
+                </h4>
+              </button>
+            </li>
+          `
+          )
+          .join('');
+      }
+
+      if (mostReadList) {
+        const topFive = appState.articles
+          .filter((a) => a.mostReadRank !== null)
+          .sort((a, b) => a.mostReadRank - b.mostReadRank);
+
+        mostReadList.innerHTML = topFive
+          .map(
+            (item) => `
+            <li>
+              <button
+                type="button"
+                onclick="navigateToRoute('/article/${escapeHtml(item.slug)}')"
+                class="flex items-start gap-3.5 text-left group w-full cursor-pointer"
+              >
+                <span class="font-display text-2xl font-extrabold text-slate-300 dark:text-slate-600 group-hover:text-desk-crimson transition-colors leading-none pt-0.5 w-6 shrink-0">
+                  ${item.mostReadRank}
+                </span>
+                <div>
+                  <h4 class="text-sm font-semibold text-desk-navy dark:text-white group-hover:text-desk-crimson transition-colors leading-snug">
+                    ${escapeHtml(item.headline)}
+                  </h4>
+                  <span class="text-[11px] text-slate-500 dark:text-slate-400 mt-1 block">
+                    ${escapeHtml(item.category)} • ${escapeHtml(item.readTime)}
+                  </span>
+                </div>
+              </button>
+            </li>
+          `
+          )
+          .join('');
+      }
+    }
+
+    /**
+     * Open Complete Article Detail Page (/article/:slug)
+     */
+    function openArticleDetail(slug, pushHistory = true) {
+      const article = appState.articles.find((a) => a.slug === slug);
+      if (!article) {
+        navigateToRoute('/', null, pushHistory);
+        return;
+      }
+
+      appState.activeArticleSlug = slug;
+      appState.activeRoute = `/article/${slug}`;
+
+      document.getElementById('detail-breadcrumb-cat').textContent = article.category;
+      document.getElementById('detail-category').textContent = article.category;
+      document.getElementById('detail-readtime').textContent = article.readTime;
+      document.getElementById('detail-headline').textContent = article.headline;
+      document.getElementById('detail-summary').textContent = article.summary;
+      document.getElementById('detail-author').textContent = article.author;
+      document.getElementById('detail-pub-date').textContent = `Published: ${article.publishedDate}`;
+      document.getElementById('detail-upd-date').textContent = `Updated: ${article.updatedDate}`;
+
+      const imgEl = document.getElementById('detail-image');
+      imgEl.src = article.image;
+      imgEl.alt = article.imageAlt;
+      imgEl.onerror = () => handleImageFallback(imgEl, article.category);
+
+      document.getElementById('detail-image-caption').textContent = article.imageCaption;
+      document.getElementById('detail-image-credit').textContent = article.imageCredit;
+
+      document.getElementById('detail-body').innerHTML = article.body
+        .map((para) => `<p>${escapeHtml(para)}</p>`)
+        .join('');
+
+      document.getElementById('detail-sources').innerHTML = article.sources
+        .map((src) => `<li>${escapeHtml(src)}</li>`)
+        .join('');
+
+      const shareUrl = `${PRODUCTION_SITE_URL}/article/${article.slug}`;
+      const encodedTitle = encodeURIComponent(`${article.headline} — Global News Desk`);
+
+      document.getElementById('detail-copy-link-btn').onclick = () =>
+        copyTextToClipboard(shareUrl, 'Article URL copied to clipboard');
+      document.getElementById('detail-share-x').href =
+        `https://twitter.com/intent/tweet?text=${encodedTitle}&url=${encodeURIComponent(shareUrl)}`;
+      document.getElementById('detail-share-linkedin').href =
+        `https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(shareUrl)}`;
+
+      // Render 3 Related Stories
+      const sameDesk = appState.articles.filter((a) => a.slug !== article.slug && a.category === article.category);
+      const otherDesks = appState.articles.filter((a) => a.slug !== article.slug && a.category !== article.category);
+      const relatedSlice = [...sameDesk, ...otherDesks].slice(0, 3);
+
+      document.getElementById('detail-related-grid').innerHTML = relatedSlice
+        .map(
+          (rel) => `
+          <article
+            onclick="navigateToRoute('/article/${escapeHtml(rel.slug)}')"
+            class="group bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 overflow-hidden shadow-2xs hover:shadow-md transition-all flex flex-col cursor-pointer"
+          >
+            <div class="aspect-[16/10] bg-slate-100 dark:bg-slate-800 overflow-hidden">
+              <img
+                src="${escapeHtml(rel.image)}"
+                alt="${escapeHtml(rel.imageAlt)}"
+                loading="lazy"
+                onerror="handleImageFallback(this, '${escapeHtml(rel.category)}')"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+              />
+            </div>
+            <div class="p-4 flex-1 flex flex-col justify-between">
+              <div>
+                <span class="text-[11px] font-bold uppercase tracking-wider text-desk-crimson">
+                  ${escapeHtml(rel.category)} • Sample
+                </span>
+                <h3 class="font-display text-base font-bold text-desk-navy dark:text-white group-hover:text-desk-crimson transition-colors leading-snug mt-1">
+                  ${escapeHtml(rel.headline)}
+                </h3>
+              </div>
+              <span class="mt-3 pt-2 border-t border-slate-100 dark:border-slate-800 text-[11px] text-slate-500 dark:text-slate-400 block">
+                ${escapeHtml(rel.publishedDate)}
+              </span>
+            </div>
+          </article>
+        `
+        )
+        .join('');
+
+      showOnlyView('article-detail-view');
+      updateSeoMetadata(
+        `${article.headline} — Global News Desk`,
+        article.summary,
+        shareUrl,
+        'article',
+        article
+      );
+      renderNavLinks();
+
+      if (pushHistory) {
+        try {
+          if (window.location.protocol !== 'about:' && window.location.origin !== 'null') {
+            history.pushState({ route: `/article/${article.slug}` }, '', `/article/${article.slug}`);
+          } else {
+            window.location.hash = `#/article/${article.slug}`;
+          }
+        } catch (err) {
+          window.location.hash = `#/article/${article.slug}`;
+        }
+      }
+
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    /**
+     * Filter, Search & Pagination Helpers
+     */
+    function selectCategoryFilter(category) {
+      appState.selectedCategory = category;
+      appState.currentPage = 1;
+      appState.itemsPerPage = 6;
+
+      if (appState.activeArticleSlug || appState.activeRoute === '/contact' || appState.activeRoute === '/privacy') {
+        showOnlyView('feed-directory-view');
+        appState.activeArticleSlug = null;
+        appState.activeRoute = '/';
+        renderNavLinks();
+      }
+
+      renderCategoryPills();
+      renderArticlesFeed();
+    }
+
+    function loadMoreArticles() {
+      appState.itemsPerPage += 6;
+      renderArticlesFeed();
+    }
+
+    function goToPage(pageNum) {
+      appState.currentPage = pageNum;
+      renderArticlesFeed();
+      const heading = document.getElementById('latest-feed-heading');
+      if (heading) heading.scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function resetAllFilters() {
+      appState.selectedCategory = 'All';
+      appState.searchQuery = '';
+      appState.currentPage = 1;
+      appState.itemsPerPage = 6;
+      syncAllSearchInputs('');
+      renderCategoryPills();
+      renderArticlesFeed();
+    }
+
+    function syncAllSearchInputs(val) {
+      ['header-search-input', 'mobile-search-input', 'feed-search-input'].forEach((id) => {
+        const el = document.getElementById(id);
+        if (el && el.value !== val) el.value = val;
+      });
+      const clearBtn = document.getElementById('clear-header-search');
+      if (clearBtn) {
+        clearBtn.classList.toggle('hidden', val.trim().length === 0);
+      }
+    }
+
+    function handleSearchQueryInput(val) {
+      appState.searchQuery = val;
+      appState.currentPage = 1;
+      syncAllSearchInputs(val);
+
+      if (appState.activeArticleSlug || appState.activeRoute === '/contact' || appState.activeRoute === '/privacy') {
+        showOnlyView('feed-directory-view');
+        appState.activeArticleSlug = null;
+        appState.activeRoute = '/';
+        renderNavLinks();
+      }
+
+      renderArticlesFeed();
+    }
+
+    /**
+     * Dynamic SEO & Schema.org NewsArticle Structured Data
+     */
+    function updateSeoMetadata(title, description, canonicalUrl, ogType = 'website', article = null) {
+      document.title = title;
+      const descEl = document.getElementById('meta-description');
+      const canonEl = document.getElementById('canonical-link');
+      const ogTitleEl = document.getElementById('og-title');
+      const ogDescEl = document.getElementById('og-description');
+      const ogUrlEl = document.getElementById('og-url');
+      const ogTypeEl = document.getElementById('og-type');
+      const twTitleEl = document.getElementById('twitter-title');
+      const twDescEl = document.getElementById('twitter-description');
+      const schemaEl = document.getElementById('structured-data');
+
+      if (descEl) descEl.setAttribute('content', description);
+      if (canonEl) canonEl.setAttribute('href', canonicalUrl);
+      if (ogTitleEl) ogTitleEl.setAttribute('content', title);
+      if (ogDescEl) ogDescEl.setAttribute('content', description);
+      if (ogUrlEl) ogUrlEl.setAttribute('content', canonicalUrl);
+      if (ogTypeEl) ogTypeEl.setAttribute('content', ogType);
+      if (twTitleEl) twTitleEl.setAttribute('content', title);
+      if (twDescEl) twDescEl.setAttribute('content', description);
+
+      if (schemaEl) {
+        if (article) {
+          schemaEl.textContent = JSON.stringify(
+            {
+              '@context': 'https://schema.org',
+              '@type': 'NewsArticle',
+              mainEntityOfPage: { '@type': 'WebPage', '@id': canonicalUrl },
+              headline: article.headline,
+              description: article.summary,
+              image: [article.image],
+              datePublished: article.publishedISO,
+              dateModified: article.publishedISO,
+              articleSection: article.category,
+              author: { '@type': 'Organization', name: article.author },
+              publisher: {
+                '@type': 'NewsMediaOrganization',
+                name: 'Global News Desk',
+                url: `${PRODUCTION_SITE_URL}/`
+              }
+            },
+            null,
+            2
+          );
+        } else {
+          schemaEl.textContent = JSON.stringify(
+            {
+              '@context': 'https://schema.org',
+              '@type': 'NewsMediaOrganization',
+              name: 'Global News Desk',
+              url: `${PRODUCTION_SITE_URL}/`,
+              description
+            },
+            null,
+            2
+          );
+        }
+      }
+    }
+
+    /**
+     * Brevo Newsletter Form Handler (POST /.netlify/functions/newsletter)
+     */
+    function initNewsletterForm() {
+      const form = document.getElementById('newsletter-form');
+      const input = document.getElementById('newsletter-email');
+      const btn = document.getElementById('newsletter-submit-btn');
+      const feedback = document.getElementById('newsletter-feedback');
+      if (!form || !input || !btn || !feedback) return;
+
+      form.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        const email = input.value.trim().toLowerCase();
+        const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+        if (!emailRegex.test(email)) {
+          showFormFeedback(feedback, 'error', 'Please enter a valid email address.');
+          return;
+        }
+
+        btn.disabled = true;
+        btn.textContent = 'Subscribing...';
+
+        try {
+          const response = await fetch('/.netlify/functions/newsletter', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+            body: JSON.stringify({ email })
+          });
+
+          const contentType = response.headers.get('content-type') || '';
+          const data = contentType.includes('application/json') ? await response.json().catch(() => ({})) : {};
+
+          if (response.status === 201 || data.status === 'subscribed') {
+            input.value = '';
+            showFormFeedback(feedback, 'success', data.message || 'Subscribed to the Global News Desk Daily Digest.');
+          } else if (response.status === 409 || data.status === 'already_subscribed' || data.alreadySubscribed) {
+            showFormFeedback(feedback, 'warning', data.message || 'This email address is already subscribed.');
+          } else if (response.status === 503 || data.status === 'unconfigured' || data.status === 'pending_backend') {
+            showFormFeedback(
+              feedback,
+              'warning',
+              data.message || 'Newsletter setup is pending: configure BREVO_API_KEY and BREVO_LIST_ID in Netlify Environment Variables.'
+            );
+          } else {
+            showFormFeedback(
+              feedback,
+              'warning',
+              `Newsletter backend is not active in this static preview (HTTP ${response.status}). Deploy /.netlify/functions/newsletter with BREVO_API_KEY and BREVO_LIST_ID to enable live subscriptions.`
+            );
+          }
+        } catch (err) {
+          showFormFeedback(
+            feedback,
+            'warning',
+            'Newsletter backend endpoint (/.netlify/functions/newsletter) is not reachable in this preview environment. No subscription was saved.'
+          );
+        } finally {
+          btn.disabled = false;
+          btn.textContent = 'Subscribe to Daily Digest';
+        }
+      });
+    }
+
+    /**
+     * Contact Form Handler (Netlify Forms POST + Honest Status Reporting)
+     */
+    function initContactForm() {
+      const form = document.getElementById('contact-form');
+      const feedback = document.getElementById('contact-feedback');
+      const submitBtn = document.getElementById('contact-submit-btn');
+      if (!form || !feedback || !submitBtn) return;
+
+      form.addEventListener('submit', async (e) => {
+        e.preventDefault();
+
+        const honeypot = document.getElementById('contact-bot-field').value.trim();
+        if (honeypot) return;
+
+        const name = document.getElementById('contact-name').value.trim();
+        const email = document.getElementById('contact-email').value.trim();
+        const subject = document.getElementById('contact-subject').value.trim();
+        const message = document.getElementById('contact-message').value.trim();
+        const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+        if (name.length < 2) {
+          showFormFeedback(feedback, 'error', 'Please enter your full name (at least 2 characters).');
+          return;
+        }
+        if (!emailRegex.test(email)) {
+          showFormFeedback(feedback, 'error', 'Please enter a valid email address.');
+          return;
+        }
+        if (subject.length < 3) {
+          showFormFeedback(feedback, 'error', 'Please enter a subject.');
+          return;
+        }
+        if (message.length < 15) {
+          showFormFeedback(feedback, 'error', 'Please write a message of at least 15 characters.');
+          return;
+        }
+
+        submitBtn.disabled = true;
+        submitBtn.textContent = 'Sending...';
+
+        const isNetlifyHost =
+          window.location.hostname.endsWith('netlify.app') ||
+          window.location.hostname === 'illustrious-gumdrop-b908c6.netlify.app';
+
+        if (!isNetlifyHost) {
+          submitBtn.disabled = false;
+          submitBtn.textContent = 'Send Message';
+          showFormFeedback(
+            feedback,
+            'warning',
+            'Preview Mode Notice: Form validation passed, but Netlify Forms captures POST submissions only when hosted on Netlify. To contact the desk immediately, email huzaimak545@gmail.com directly.'
+          );
+          return;
+        }
+
+        try {
+          const encoded = new URLSearchParams({
+            'form-name': 'contact',
+            'bot-field': '',
+            name,
+            email,
+            subject,
+            message
+          }).toString();
+
+          const res = await fetch('/', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+            body: encoded
+          });
+
+          if (res.ok) {
+            form.reset();
+            showFormFeedback(
+              feedback,
+              'success',
+              'Message received by Netlify Forms. Ensure email notifications to huzaimak545@gmail.com are active in Netlify Dashboard -> Forms -> contact -> Notifications.'
+            );
+          } else {
+            showFormFeedback(
+              feedback,
+              'error',
+              `Submission returned HTTP ${res.status}. Please email huzaimak545@gmail.com directly.`
+            );
+          }
+        } catch (err) {
+          showFormFeedback(
+            feedback,
+            'error',
+            'Network error while submitting to Netlify Forms. Please email huzaimak545@gmail.com directly.'
+          );
+        } finally {
+          submitBtn.disabled = false;
+          submitBtn.textContent = 'Send Message';
+        }
+      });
+    }
+
+    function showFormFeedback(el, type, message) {
+      el.classList.remove(
+        'hidden',
+        'bg-emerald-500/15',
+        'text-emerald-300',
+        'text-emerald-700',
+        'border-emerald-500/30',
+        'bg-amber-500/15',
+        'text-amber-300',
+        'text-amber-800',
+        'border-amber-500/30',
+        'bg-red-500/15',
+        'text-red-300',
+        'text-red-700',
+        'border-red-500/30',
+        'border'
+      );
+      el.classList.add('border');
+
+      const inDarkCard = Boolean(el.closest('#newsletter-section'));
+      if (type === 'success') {
+        el.classList.add('bg-emerald-500/15', 'border-emerald-500/30', inDarkCard ? 'text-emerald-300' : 'text-emerald-700');
+      } else if (type === 'warning') {
+        el.classList.add('bg-amber-500/15', 'border-amber-500/30', inDarkCard ? 'text-amber-300' : 'text-amber-800');
+      } else {
+        el.classList.add('bg-red-500/15', 'border-red-500/30', inDarkCard ? 'text-red-300' : 'text-red-700');
+      }
+
+      el.textContent = message;
+    }
+
+    /**
+     * Clipboard & Toast Helpers
+     */
+    function copyTextToClipboard(text, toastMsg) {
+      const textarea = document.createElement('textarea');
+      textarea.value = text;
+      textarea.setAttribute('readonly', '');
+      textarea.style.position = 'absolute';
+      textarea.style.left = '-9999px';
+      document.body.appendChild(textarea);
+      textarea.select();
+      try {
+        document.execCommand('copy');
+        showToast(toastMsg || 'Copied to clipboard');
+      } catch (e) {
+        showToast('Copy value: ' + text);
+      }
+      document.body.removeChild(textarea);
+    }
+
+    function copyElementText(elementId) {
+      const el = document.getElementById(elementId);
+      if (!el) return;
+      copyTextToClipboard(el.textContent, 'Configuration snippet copied to clipboard');
+    }
+
+    let toastTimer = null;
+    function showToast(msg) {
+      const toast = document.getElementById('toast-notification');
+      const textEl = document.getElementById('toast-message');
+      if (!toast || !textEl) return;
+      textEl.textContent = msg;
+      toast.classList.remove('hidden');
+      toast.classList.add('flex');
+      if (toastTimer) clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.add('hidden');
+        toast.classList.remove('flex');
+      }, 3200);
+    }
+
+    /**
+     * Dark / Light Mode Toggle
+     */
+    function initThemeToggle() {
+      const btn = document.getElementById('theme-toggle-btn');
+      const label = document.getElementById('theme-toggle-icon');
+      const root = document.documentElement;
+
+      function syncThemeLabel() {
+        const isDark = root.classList.contains('dark');
+        if (label) label.textContent = isDark ? 'Light Mode' : 'Dark Mode';
+      }
+
+      syncThemeLabel();
+
+      if (btn) {
+        btn.addEventListener('click', () => {
+          root.classList.toggle('dark');
+          syncThemeLabel();
+        });
+      }
+    }
+
+    /**
+     * Deployment Config & Safe Non-Mutating QA Suite
+     */
+    function toggleQaModal(open) {
+      const modal = document.getElementById('qa-modal');
+      if (!modal) return;
+      if (open) {
+        modal.classList.remove('hidden');
+        runClientQaSuite();
+      } else {
+        modal.classList.add('hidden');
+      }
+    }
+
+    async function runClientQaSuite() {
+      const listEl = document.getElementById('qa-results-list');
+      const sitemapEl = document.getElementById('sitemap-xml-code');
+      if (!listEl) return;
+
+      // 1. Strict Branding Check (Global News Desk only; zero unauthorized brand strings)
+      const fullDocText = document.documentElement.innerHTML;
+      const hasGlobalNewsDesk = document.title.includes('Global News Desk') && fullDocText.includes('Global News Desk');
+      const hasUnauthorizedBrand = /explainer\s*desk/i.test(fullDocText);
+
+      // 2. All 16 Editorial Demo Stories & Labels
+      const totalStories = appState.articles.length;
+      const allDemoLabeled = appState.articles.every(
+        (a) => Array.isArray(a.sources) && a.sources.some((s) => s.includes('Editorial Demo Content (Sample — Not Live Verified News)'))
+      );
+      const tickerHasDemoLabel = Boolean(document.getElementById('ticker-content')?.textContent.includes('Editorial Demo Content'));
+
+      // 3. All 12 Routes
+      const namedRouteKeys = ['/', '/world', '/politics', '/economy', '/asia-pacific', '/middle-east', '/europe', '/africa', '/climate', '/contact', '/privacy'];
+      const allNamedRoutesReady = namedRouteKeys.every((r) => Boolean(ROUTES[r]));
+      const articleRouteReady = resolveVirtualRoute('/article/geneva-maritime-shipping-corridor-protocol').kind === 'article';
+
+      // 4. Netlify Forms DOM Check
+      const activeForm = document.querySelector('#contact-view form[name="contact"][data-netlify="true"]');
+      const staticForm = document.querySelector('form[name="contact"][data-netlify="true"][hidden]');
+      const formDomValid = Boolean(
+        activeForm &&
+          staticForm &&
+          activeForm.querySelector('input[name="form-name"][value="contact"]') &&
+          activeForm.querySelector('input[name="bot-field"]')
+      );
+
+      // 5. Safe GET Health-Check on Newsletter Function
+      let newsletterStatus = 'PENDING BACKEND';
+      let newsletterMsg = 'GET /.netlify/functions/newsletter not reachable in static preview (0 subscribers created).';
+      try {
+        const res = await fetch('/.netlify/functions/newsletter', { method: 'GET', headers: { Accept: 'application/json' } });
+        const ct = res.headers.get('content-type') || '';
+        const data = ct.includes('application/json') ? await res.json().catch(() => ({})) : {};
+        if (res.ok && data.configured === true) {
+          newsletterStatus = 'PASS';
+          newsletterMsg = 'GET /.netlify/functions/newsletter healthy & Brevo credentials configured (0 subscribers mutated).';
+        } else {
+          newsletterMsg = data.message || `Endpoint returned HTTP ${res.status}; set BREVO_API_KEY & BREVO_LIST_ID in Netlify.`;
+        }
+      } catch (e) {
+        newsletterStatus = 'PENDING BACKEND';
+      }
+
+      const checks = [
+        {
+          status: hasGlobalNewsDesk && !hasUnauthorizedBrand ? 'PASS' : 'FAIL',
+          text: 'Strict Branding Check: "Global News Desk" restored everywhere with zero unauthorized brand references'
+        },
+        {
+          status: totalStories === 16 && allDemoLabeled && tickerHasDemoLabel ? 'PASS' : 'FAIL',
+          text: 'Content & Labeling: All 16 stories loaded across 8 desks with explicit Editorial Demo Content labels'
+        },
+        {
+          status: allNamedRoutesReady && articleRouteReady ? 'PASS' : 'FAIL',
+          text: 'Routing: All 12 routes (/, /world, /politics, /economy, /asia-pacific, /middle-east, /europe, /africa, /climate, /contact, /privacy, /article/:slug) verified'
+        },
+        {
+          status: formDomValid ? 'PASS' : 'FAIL',
+          text: 'Contact & Netlify Forms: huzaimak545@gmail.com mailto link + static & active form[name="contact"][data-netlify="true"] verified'
+        },
+        {
+          status: 'PENDING BACKEND',
+          text: 'Netlify Forms Email Alert: Requires live Netlify deploy + enabling email notification to huzaimak545@gmail.com in Netlify Dashboard'
+        },
+        {
+          status: newsletterStatus,
+          text: `Brevo Newsletter Health-Check: ${newsletterMsg}`
+        },
+        {
+          status: runtimeConsoleErrors.length === 0 ? 'PASS' : 'FAIL',
+          text: `Console Error Check: ${runtimeConsoleErrors.length} uncaught runtime errors`
+        }
+      ];
+
+      listEl.innerHTML = checks
+        .map((c) => {
+          const color =
+            c.status === 'PASS'
+              ? 'text-emerald-600 dark:text-emerald-400'
+              : c.status === 'FAIL'
+                ? 'text-red-600 dark:text-red-400'
+                : 'text-amber-600 dark:text-amber-400';
+          return `<li class="${color}">[${c.status}] ${escapeHtml(c.text)}</li>`;
+        })
+        .join('');
+
+      if (sitemapEl) {
+        const routeUrls = Object.keys(ROUTES)
+          .map((p) => `  <url><loc>${PRODUCTION_SITE_URL}${p === '/' ? '' : p}</loc></url>`)
+          .join('\n');
+        const articleUrls = appState.articles
+          .map((a) => `  <url><loc>${PRODUCTION_SITE_URL}/article/${a.slug}</loc></url>`)
+          .join('\n');
+        sitemapEl.textContent = `<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${routeUrls}\n${articleUrls}\n</urlset>`;
+      }
+    }
+
+    async function runSafeNewsletterHealthCheck() {
+      const outEl = document.getElementById('newsletter-test-results');
+      if (!outEl) return;
+
+      outEl.innerHTML = '<div class="text-slate-500">Running non-mutating client validation &amp; GET /.netlify/functions/newsletter health-check...</div>';
+      const invalidRejected = !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test('invalid-email-address');
+
+      let line = '';
+      let cls = 'text-amber-600 dark:text-amber-400';
+      try {
+        const res = await fetch('/.netlify/functions/newsletter', { method: 'GET', headers: { Accept: 'application/json' } });
+        const ct = res.headers.get('content-type') || '';
+        const data = ct.includes('application/json') ? await res.json().catch(() => ({})) : {};
+        if (res.ok && data.configured === true) {
+          cls = 'text-emerald-600 dark:text-emerald-400';
+          line = `[PASS — HTTP ${res.status}] ${data.message}`;
+        } else {
+          line = `[PENDING BACKEND — HTTP ${res.status}] ${data.message || 'Awaiting BREVO_API_KEY and BREVO_LIST_ID in Netlify.'}`;
+        }
+      } catch (e) {
+        line = '[PENDING BACKEND] /.netlify/functions/newsletter is not active in this static preview. Zero subscribers were created.';
+      }
+
+      outEl.innerHTML = `
+        <div class="${invalidRejected ? 'text-emerald-600 dark:text-emerald-400' : 'text-red-600 dark:text-red-400'}">[${invalidRejected ? 'PASS' : 'FAIL'} — CLIENT VALIDATOR] Malformed email rejected locally before network call.</div>
+        <div class="${cls}">${escapeHtml(line)}</div>
+      `;
+    }
+
+    /**
+     * Initialize Application on DOMContentLoaded
+     */
+    document.addEventListener('DOMContentLoaded', () => {
+      initThemeToggle();
+      renderNavLinks();
+      renderTicker();
+      renderCategoryPills();
+      renderFeaturedHero();
+      renderSidebarLists();
+      initNewsletterForm();
+      initContactForm();
+
+      // Search input listeners
+      ['header-search-input', 'mobile-search-input', 'feed-search-input'].forEach((id) => {
+        const el = document.getElementById(id);
+        if (el) {
+          el.addEventListener('input', (e) => handleSearchQueryInput(e.target.value));
+        }
+      });
+
+      const clearHeaderBtn = document.getElementById('clear-header-search');
+      if (clearHeaderBtn) {
+        clearHeaderBtn.addEventListener('click', () => handleSearchQueryInput(''));
+      }
+
+      // Mobile menu button
+      const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+      const mobileDrawer = document.getElementById('mobile-drawer');
+      if (mobileMenuBtn && mobileDrawer) {
+        mobileMenuBtn.addEventListener('click', () => {
+          const isHidden = mobileDrawer.classList.toggle('hidden');
+          mobileMenuBtn.setAttribute('aria-expanded', String(!isHidden));
+        });
+      }
+
+      // Back-to-top visibility on scroll
+      const backToTopBtn = document.getElementById('back-to-top-btn');
+      window.addEventListener('scroll', () => {
+        if (!backToTopBtn) return;
+        if (window.scrollY > 400) {
+          backToTopBtn.classList.remove('hidden');
+        } else {
+          backToTopBtn.classList.add('hidden');
+        }
+      });
+
+      // Auto-advance sample wire ticker when not paused
+      setInterval(() => {
+        if (!appState.tickerPaused) {
+          stepTicker(1);
+        }
+      }, 6500);
+
+      // Browser history & hash navigation listeners
+      window.addEventListener('popstate', () => {
+        const route = getInitialRouteFromLocation();
+        navigateToRoute(route, null, false);
+      });
+
+      window.addEventListener('hashchange', () => {
+        const hash = window.location.hash;
+        if (hash && hash.startsWith('#/')) {
+          navigateToRoute(normalizeRoutePath(hash), null, false);
+        }
+      });
+
+      // Resolve initial route cleanly
+      const initialRoute = getInitialRouteFromLocation();
+      navigateToRoute(initialRoute, null, false);
+    });
+  </script>
+</body>
+</html>
